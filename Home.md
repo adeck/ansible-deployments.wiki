@@ -6,5 +6,10 @@ This situation is rapidly being remedied, but in the meantime ensure your seats 
 
 ## New recruit?
 
+That's awesome!
+
 If you're new, and want to help, there are some important [guidelines](guidelines) you'll want to know about; these make it easy to find whatever you might be looking for, and they make it easier for others to understand your code, and find what they're looking for. You may also want to take a look at the current documentation on the various [roles](roles), to help you decide where to start.
 
+## Just browsing? Want to use any of this?
+
+The two places you'll want to start are [projects](projects) and [roles](roles). To make it easier to navigate the repo, it's also strongly recommended you read [the project structure guidelines](guidelines-structure).
