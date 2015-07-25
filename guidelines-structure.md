@@ -1,4 +1,4 @@
-# Repo Structure Guidelines Index
+# Repo Structure Guidelines
 
 - [Overall Structure](#overall-structure)
 - [Project Structure](#project-structure)
