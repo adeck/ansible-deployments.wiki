@@ -46,4 +46,4 @@ Without further ado...
        - name: install gcc
          yum: name=gcc state=present
 
-2. Packages should always be either `present` or `absent`; use of `latest` must be approved on a case-by-case basis, and should only be used in security hardening contexts. Where possible, package versioning should be left up to the person running the play, not the one writing the role. Naturally the line may become somewhat blurred for a `spacewalk`, `aptly`, `pkgng`, etc. and that will be taken into account for such roles.
+2. Packages should always be either `present` or `absent`; use of `latest` must be approved on a case-by-case basis, and should only be used in security hardening contexts. Where possible, package versioning should be left up to the person running the play, not the one writing the role. Naturally the line may become somewhat blurred in a role for `spacewalk`, `aptly`, `pkgng`, etc. and that will be taken into account for such roles.
