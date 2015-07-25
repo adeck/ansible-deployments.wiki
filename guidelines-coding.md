@@ -1,8 +1,8 @@
 # Index
 
-- [Index](#Index)
-- [Why?](#Why)
-- [General](#General)
+- [Index](#index)
+- [Why?](#why)
+- [General](#general)
 
 # Why?
 
