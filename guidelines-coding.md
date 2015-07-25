@@ -1,7 +1,7 @@
 # Index
 
 - [Why Should I Read This?](#why)
-- [General](#general)
+- [General Guidelines](#general-guidelines)
 - [Code Formatting](#code-formatting)
   - [All Code](#all-code)
   - [Ansible-Specific](#ansible-specific)
@@ -16,7 +16,7 @@ This document covers coding guidelines, but there are also [equally important do
 
 Without further ado...
 
-# General
+# General Guidelines
 
 1. If it is impossible in a given circumstance to comply with a given requirement, document the exception and give a brief explanation of why it was necessary in both the commit comment, and (if you are writing a role) in a file called `exceptions.md` under the `doc` directory for that role.
 2. Any pull request comment should begin with the string "REQUEST". Why? To make it easy to detect people who haven't read the guidelines.
