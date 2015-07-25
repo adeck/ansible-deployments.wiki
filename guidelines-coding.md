@@ -1,0 +1,47 @@
+# Index
+
+- [Index](#Index)
+- [Why?](#Why)
+- [General](#General)
+
+# Why?
+
+Guidelines are important for any coding project; they make it easy for new people to join, and make it easier for everyone to maintain and improve the existing codebase. Some rules are added for readability, some are for navigational ease, some are intended to increase modularity, others are intended for security. None of these guidelines are arbitrary; they all have specific, practical reasons behind them, even if those reasons aren't given alongside the rule.
+
+As such, conforming to all the specifications here is important, and in fact it is a prerequisite for considering a code submission. If you do not conform to all the (applicable) specifications listed here, **your pull request will be summarily denied, you will be given the reason why, and you will be directed to this page**. That having been said, lack of compliance to these guidelines is not the only grounds for denial of a pull request; these are simply the minimal requirements which are universally-applicable enough to merit explicit mention.
+
+This document covers coding guidelines, but there are also equally important documents which cover [documentation guidelines](guidelines/documentation) and [testing guidelines](guidelines/testing). If you're doing any coding at all, reading the testing guidelines is mandatory, and if you're planning on writing / editing documentation, or writing any more code than a bugfix, reading the documentation guidelines is also mandatory.
+
+Without further ado...
+
+# General
+
+1. If it is impossible in a given circumstance to comply with a given requirement, document the exception and give a brief explanation of why it was necessary in both the commit comment, and (if you are writing a role) in a file called `exceptions.md` under the `doc` directory for that role.
+2. Any pull request comment should begin with the string "REQUEST". Why? To make it easy to detect people who haven't read the guidelines.
+3. Commits must not be made to `master` until they have been tested, and the precise nature of that testing has been documented in the "testing" section of the wiki article for each role. See [testing](testing) and [documentation](documentation). At a bare minimum, the role must be run as part of a playbook twice against a clean install of the operating system it targets. The first run is executed to establish that the role performs its tasks successfully on initial run, the second is to establish the [idempotence](https://en.wikipedia.org/wiki/Idempotence#Computer_science_meaning) of the first run.
+4. The correct / canonical way to begin a new project is to source `lib.sh`, cd into `projects`, and run `create <NAME_OF_PROJECT>`.
+
+# Code Formatting
+## All Code
+
+1. All lines must be 80 characters or fewer where possible.
+2. Raw tab characters, `\t`, should not be present anywhere. Most languages support the `\t` escape sequence if it is necessary, including bash (via interpolated strings; specifically `$'\t'` should work).
+3. No line (including empty lines) should contain trailing whitespace.
+4. Indenting at each level should be two (2) spaces.
+
+## Ansible-Specific
+
+1. Task parameters should always be broken across lines; the `=` syntax should never be used.
+  So, this is good:
+  
+      - name: install gcc
+        yum:
+          name: gcc
+          state: present
+  
+  While this is not:
+  
+       - name: install gcc
+         yum: name=gcc state=present
+
+2. Packages should always be either `present` or `absent`; use of `latest` must be approved on a case-by-case basis, and should only be used in security hardening contexts. Where possible, package versioning should be left up to the person running the play, not the one writing the role. Naturally the line may become somewhat blurred for a `spacewalk`, `aptly`, `pkgng`, etc. and that will be taken into account for such roles.
