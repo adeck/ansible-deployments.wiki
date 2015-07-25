@@ -47,4 +47,4 @@ Without further ado...
          yum: name=gcc state=present
 
 2. Packages should always be either `present` or `absent`; use of `latest` must be approved on a case-by-case basis, and should only be used in security hardening contexts. Where possible, package versioning should be left up to the person running the play, not the one writing the role. Naturally the line may become somewhat blurred in a role for `spacewalk`, `aptly`, `pkgng`, etc. and that will be taken into account for such roles.
-3. Any config files managed by ansible should begin with an `{{ ansible_managed}}` comment.
+3. Any plaintext / config files managed by ansible should begin with an `{{ ansible_managed}}` comment if they are going to be copied to the remote.
