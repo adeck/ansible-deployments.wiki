@@ -25,10 +25,13 @@ Without further ado...
 
 - Task parameters should always be broken across lines; the `=` syntax should never be used.
   So, this is good:
+  
       - name: install gcc
         yum:
           name: gcc
           state: present
-   While this is not:
+  
+  While this is not:
+  
        - name: install gcc
          yum: name=gcc state=present
