@@ -17,13 +17,13 @@ Without further ado...
 # Code Formatting
 ## General
 
-- All lines must be 80 characters or fewer where possible.
-- Raw tab characters, `\t`, should not be present anywhere. Most languages support the `\t` escape sequence if it is necessary, including bash (via interpolated strings; specifically `$'\t'` should work).
-- No line (including empty lines) should contain trailing whitespace.
+1. All lines must be 80 characters or fewer where possible.
+2. Raw tab characters, `\t`, should not be present anywhere. Most languages support the `\t` escape sequence if it is necessary, including bash (via interpolated strings; specifically `$'\t'` should work).
+3. No line (including empty lines) should contain trailing whitespace.
 
 ## Ansible-Specific
 
-- Task parameters should always be broken across lines; the `=` syntax should never be used.
+4. Task parameters should always be broken across lines; the `=` syntax should never be used.
   So, this is good:
   
       - name: install gcc
