@@ -1,4 +1,4 @@
-# Index
+# Coding Guidelines Index
 
 - [Why Should I Read This?](#why)
 - [General Guidelines](#general-guidelines)
