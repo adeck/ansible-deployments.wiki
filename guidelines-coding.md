@@ -12,7 +12,7 @@ Conforming to all the specifications here is a prerequisite for all code submiss
 
 Guidelines are important for any coding project; they make it easy for new people to join, and make it easier for everyone to maintain and improve the existing codebase. Some rules are added for readability, some are for navigational ease, some are intended to increase modularity, others are intended for security. None of these guidelines are arbitrary; they all have specific, practical reasons behind them, even if (for conciseness' sake) those reasons aren't given alongside the rule.
 
-This document covers coding guidelines, but there are also [equally important documents](guidelines) which cover documentation, testing, and project structure. If you're doing any coding at all, reading the testing guidelines is mandatory, and if you're planning on writing / editing documentation, or writing any more code than a bugfix, reading the documentation guidelines is also mandatory.
+This document covers coding guidelines, but there are also [equally important documents](guidelines) which cover the guidelines for documentation, testing, and project structure. If you're doing any coding at all, reading the testing guidelines is mandatory, and if you're planning on writing / editing documentation, or writing any more code than a bugfix, reading the documentation guidelines is also mandatory.
 
 Without further ado...
 
