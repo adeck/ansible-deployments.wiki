@@ -1,4 +1,4 @@
-# Index
+# Guidelines Index
 
 - [What Should I Read?](#what-should-i-read)
 - [Current List of Guidelines](#current-list-of-guidelines)
