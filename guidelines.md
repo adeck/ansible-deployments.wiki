@@ -11,7 +11,7 @@ If you just want to use the code / understand where everything is and how it's o
 
 # Current List of Guidelines
 
-- [Project Structure](guidelines-structure)
+- [Repo Structure](guidelines-structure)
 - [Coding](guidelines-coding)
 - [Testing](guidelines-testing)
 - [Documentation](guidelines-documentation)
