@@ -1,6 +1,5 @@
 # Index
 
-- [Index](#index)
 - [Why?](#why)
 - [General](#general)
 - [Code Formatting](#code-formatting)
