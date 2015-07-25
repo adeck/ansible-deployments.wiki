@@ -21,7 +21,7 @@ Without further ado...
 1. If it is impossible in a given circumstance to comply with a given requirement, document the exception and give a brief explanation of why it was necessary in both the commit comment, and (if you are writing a role) in a file called `exceptions.md` under the `doc` directory for that role.
 2. Any pull request comment should begin with the string "REQUEST". Why? To make it easy to detect people who haven't read the guidelines.
 3. Commits must not be made to `master` until they have been tested, and the precise nature of that testing has been documented in the "testing" section of the wiki article for each role. See [testing](guidelines-testing) and [documentation](guidelines-documentation). At a bare minimum, the role must be run as part of a playbook twice against a clean install of the operating system it targets. The first run is executed to establish that the role performs its tasks successfully on initial run, the second is to establish the [idempotence](https://en.wikipedia.org/wiki/Idempotence#Computer_science_meaning) of the first run.
-4. The correct / canonical way to begin a new project is to source `lib.sh`, cd into `projects`, and run `create <NAME_OF_PROJECT>`.
+4. The correct / canonical way to begin a new project is to source `lib.sh`, cd into `projects`, and run `create <NAME_OF_PROJECT>`. This guarantees a baseline of compliance to project structure guidelines.
 
 # Code Formatting
 ## All Code
