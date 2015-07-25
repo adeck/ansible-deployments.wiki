@@ -15,3 +15,4 @@ If you just want to use the code / understand where everything is and how it's o
 - [Coding](guidelines-coding)
 - [Testing](guidelines-testing)
 - [Documentation](guidelines-documentation)
+- [Issue Tracking](guidelines-issue-tracking)
