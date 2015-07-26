@@ -15,7 +15,6 @@
 7. When someone expresses unfamiliarity with a given process or technology mentioned on a given wiki page, if at least one in four of the people who participate in subsequent discussion were not familiar with the process or technology at the time the ticket was created, the referenced documentation must be updated to (at minimum) include a link to more information about the process or technology.
   
   In other words...
-  
   - if someone has no idea what a DNS server is, and
   - DNS servers are mentioned in the wiki page for the `bind` role, and
   - that confused person opens up an issue ticket to ask about the `bind` role's wiki page, and
