@@ -47,7 +47,7 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
   </tr>
   <tr>
     <td>testing</td>
-    <td>Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels.</td>
+    <td>Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; in other words, if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels.</td>
   </tr>
   <tr>
     <td>wontfix</td>
