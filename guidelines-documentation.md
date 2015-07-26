@@ -1,0 +1,22 @@
+# Documentation Guidelines Index
+
+- [All Documentation](#all-documentation)
+- [Roles](#roles)
+- [Projects](#projects)
+
+# All Documentation
+
+1. Must begin with an H1 header of the form `<TOPIC> Index`, where `<TOPIC>` is the topic, usually not the same as the name, of the page. Beneath that header there must be an index, with links to each header in the document. 
+2. In lieu of a normal directory structure, pages are disambiguated into categories by prefixes. The page you're currently reading, for example, falls under the `guidelines` category, and covers `documentation`, so it is named `guidelines-documentation`. However, its topic is "Documentation Guidelines". The name and topic do not need to share the same words, but the name should reflect the topic in a meaningful way.
+3. Sentences should be grammatically correct and proofread (so, reread from start to finish before submission) for grammar and spelling errors.
+4. Use of abbreviations is permitted for common proper names in computing (SaaS, SMTP, TCP, IP, NNTP, NTP, SSH, etc.), but not for informal phrases (FUBAR, SNAFU, PEBKAC, YOLO, etc.).
+5. Language should be overwhelmingly formal, although very occasional and brief jokes are allowed. When a joke is made, it should never make reference to any topic a [reasonable person](https://en.wikipedia.org/wiki/Reasonable_person) would be uncomfortable with their five-year-old hearing.
+6. The reader is assumed to be familiar with Ansible, Python, and programming in general. An author may assume the reader has taken at least an introductory college-level course in computer science, and is familiar with common data structures, algorithms, programming paradigms / patterns. It is also safe to assume the reader is familiar with common system administration tasks and tools (`cron`, `logrotate`, `yum`, `apt`, `bash`, `ip`). When there is debate over what tools or processes count as common, and at least one in four of the participants is unfamiliar with the process or technology, first reference to it must be made a link to further information.
+
+# Roles
+
+1. All roles must have an associated document under `roles-<ROLE_NAME>`, where `<ROLE_NAME>` is the name of the role 
+
+# Projects
+
+1. All projects must have an associated document under `projects-<PROJECT_NAME>`, where `<PROJECT_NAME>` is the name of the project.
