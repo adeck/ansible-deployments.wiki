@@ -16,7 +16,13 @@
   
   In other words...
   
-  -  if someone has no idea what a DNS server is, and it's mentioned in the wiki page for the `bind` role, and that confused person opens up an issue ticket to ask about the wiki page.
+  - if someone has no idea what a DNS server is, and
+  - DNS servers are mentioned in the wiki page for the `bind` role, and
+  - that confused person opens up an issue ticket to ask about the `bind` role's wiki page, and
+  - in the comment discussion on the issue ticket, at least one in four of the commenters didn't know what a DNS server was when the ticket was created, then
+  - the `bind` role wiki page must be edited, and the first reference to [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) on that page must be turned into a link which points to more information about DNS.
+8. Provide examples! Abstract ideas easier are often far easier to understand by providing concrete example code / example scenarios.
+9. Diagrams and images are permitted and encouraged. Not every article needs them, and their presence is certainly not a requirement, but keep them in mind. For showing dependencies, relationships between machines / roles, timelines, and control flow, they are especially useful.
 
 # Roles
 
