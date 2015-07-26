@@ -1,12 +1,13 @@
 # Repo Structure Guidelines Index
 
+- [Goals](#goals)
 - [Overall Structure](#overall-structure)
 - [Project Structure](#project-structure)
 - [Compliance Functions](#compliance-functions)
 
-# Overall Structure
+# Goals
 
-The general ideas underlying the structure of this repository are as follows:
+The goals underlying the structure of this repository are as follows:
 
 - Every role should be easily pluggable into any project which might wish to use that role, which means that:
   - All variables should be easy to locate.
@@ -18,6 +19,8 @@ The general ideas underlying the structure of this repository are as follows:
   - All the end user needs to do to get their project running is define the inventory file, fill in the `host_vars` for their setup as specified in the documentation for the role, and run the playbook.
 
 Everything else in this document can be understood within that framework.
+
+# Overall Structure
 
 # Project Structure
 
