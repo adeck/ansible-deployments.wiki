@@ -1,6 +1,6 @@
 # Issue Tracking Guidelines Index
 
-- How to Use This Document
+- [How to Use This Document](#how-to-use-this-document)
 - [Labels](#labels)
   - [General-Purpose Labels](#general-purpose-labels)
   - [Priorities](#priorities)
