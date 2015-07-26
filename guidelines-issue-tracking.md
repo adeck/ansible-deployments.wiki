@@ -131,7 +131,7 @@ If you feel a new label would be useful, open an issue tagged with `issue-tracki
 
 # Milestones
 
-## Regular Milestones
+## Regular Milestones &amp; Ticket Auditing
 
 To create a milestone, there must be three issues which would fall under that milestone, and which are not currently assigned to another milestone. The milestone must have a description of at least one grammatically correct sentence with a different phrasing from that used in the title, and it must have a "due date" assigned (even if that date is only tentative).
 
