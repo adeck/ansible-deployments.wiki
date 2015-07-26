@@ -76,12 +76,12 @@ The priority associated with a given issue is indicated by one of the following 
   <tr>
     <td>P2</td>
     <td>When something is important, but not dangerous. Anything labeled both `security` and `bug` which isn't a P1 must be a P2.</td>
-    <td>Should be started as soon as possible, and completed within a week of being started, if possible.</td>
+    <td>Should be started as soon as possible, and completed within a week of being started, if possible. There shouldn't be many of these.</td>
   </tr>
   <tr>
     <td>P3</td>
     <td>When in doubt, make it a P3. Regular tasks and everyday maintenance falls under P3. Anytime someone's working on some new piece of functionality, that's a P3.</td>
-    <td>These are the body of most people's work. Anyone not working on, or not qualified to work on, a P1 or a P2 can work on these. No more than two of these at any one time. At least eight hours a week should be spent on each of these.</td>
+    <td>These are the body of most people's work. Anyone not working on, or not qualified to work on, a P1 or a P2 can work on these. No individual should be working on more than two of these at any one time. At least eight hours a week should be spent on each of these.</td>
   </tr>
   <tr>
     <td>P4</td>
