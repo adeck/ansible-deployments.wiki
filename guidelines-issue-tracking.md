@@ -11,8 +11,8 @@
     - [Enhancements](#enhancements)
   - [New Labels](#new-labels)
 - [Milestones](#milestones)
-  - [Current Milestones](#current-milestones)
-  - [New Milestones](#new-milestones)
+  - [Regular Milestones &amp; Ticket Auditing](#regular-milestones-ticket-auditing)
+  - [Ongoing Milestones](#ongoing-milestones)
 
 # How to Use This Document
 
