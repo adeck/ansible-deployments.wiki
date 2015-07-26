@@ -14,17 +14,17 @@
 # How to Use This Document
 
 # Labels
-## New Labels
-
-Ideally, we do this as little as possible. If you feel a new label would be useful, open an issue tagged with `issue-tracking` and `enhancement`.
 
 ## Priorities
 
 The priority associated with a given issue is indicated by one of the following labels. While the exact priority of a given issue can be difficult to determine, 
 
-
 ## Project Labels
 
 ## Tasks v. Enhancements
+
+## New Labels
+
+Ideally, we do this as little as possible. If you feel a new label would be useful, open an issue tagged with `issue-tracking` and `enhancement`.
 
 # Milestones
