@@ -28,12 +28,12 @@ Everything else in this document can be understood within that framework.
 ├── lib.sh
 ├── projects/
 |   ├── ...
-|   &#8942;
+|   ⋮
 |   └── ...
 └── shared/
     └── roles/
         ├── ...
-        &#8942;
+        ⋮
         └── ...
 ```
 
