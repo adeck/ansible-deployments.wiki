@@ -53,6 +53,7 @@ It's an enhancement if any of the following are true...
 - It may take longer than a two days to complete.
 - It would involve some change to the codebase or development process, or the change it suggests would involve significant change.
 - It is a feature request.
+- It would be a task or a job, but the person labeling it is not the person to whom it's assigned.
 
 ## New Labels
 
