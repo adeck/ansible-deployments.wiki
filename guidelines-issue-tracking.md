@@ -5,7 +5,7 @@
   - [General-Purpose Labels](#general-purpose-labels)
   - [Priorities](#priorities)
   - [Project Labels](#project-labels)
-  - [Tasks v. Enhancements](#tasks-v.-enhancements)
+  - [Tasks v. Enhancements](#tasks-v-enhancements)
   - [New Labels](#new-labels)
 - [Milestones](#milestones)
   - [Current Milestones](#current-milestones)
