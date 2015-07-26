@@ -60,7 +60,7 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
 </table>
 ## Priorities
 
-The priority associated with a given issue is indicated by one of the following labels. While the exact priority of a given issue can be difficult or impossible to determine, it is useful to be able to group tasks by generally how important they are and, correspondingly, how much effort should be expended on them. Hopefully the below table will clear up any questions.
+The priority associated with a given issue is indicated by one of the following mint-green labels. While the exact priority of a given issue can be difficult or impossible to determine, it is useful to be able to group tasks by generally how important they are and, correspondingly, how much effort should be expended on them. Hopefully the below table will clear up any questions.
 
 <table>
   <tr>
@@ -91,6 +91,8 @@ The priority associated with a given issue is indicated by one of the following 
 </table>
 
 ## Project Labels
+
+For every new project, that project should be assigned an orange label (to match the other project labels) and added to the list of roles [here](roles). The project label must bear the same name as the directory under `projects` associated with the given project. Items should only be given a label associated with a particular project if the ticket is specific to that project **and only that project**. So, for example, despite the fact that the `ferm` role should be included in all projects, a ticket which affects the `ferm` role shouldn't be labeled with all the project labels **unless** the issue only relates to how the `ferm` role is behaving with respect to that project.
 
 ## Tasks, Jobs, and Enhancements
 
@@ -128,6 +130,23 @@ Ideally, we do this as little as possible, and only if there are at least four i
 If you feel a new label would be useful, open an issue tagged with `issue-tracking`, `enhancement`, and `P3` and wait for feedback. Do **not** simply create the label.
 
 # Milestones
-## Current Milestones
 
-## New Milestones
+## Regular Milestones
+
+To create a milestone, there must be three issues which would fall under that milestone, and which are not currently assigned to another milestone. The milestone must have a description of at least one grammatically correct sentence with a different phrasing from that used in the title, and it must have a "due date" assigned (even if that date is only tentative).
+
+When the due date is reached, if the milestone hasn't been closed, a P3 issue must be opened, assigned the `P2` label, and added to the `no-backlog` milestone. This should prompt a discussion between the people working on the milestone, and re-evaluation of all the outstanding issues associated with the milestones. Primarily, this issue should focus on the issues' associated time status (`task`, `job`, or `enhancement`), priority status (`P1` through `P4`), goal status (`may-not-fix` and `wontfix`), and asignees.
+
+This `no-backlog` issue should be closed once all the outstanding milestone issues have been reviewed / re-evaluated and a new due date for the milestone has been set.
+
+New tickets should be assigned to the `no-milestone` milestone, which should have a recurring monthly due date.
+
+## Ongoing Milestones
+
+For an ongoing milestone (one which lacks a due date), it must be approved. A ticket should be opened with the `issue-tracking`, `enhancement`, and `P3` labels. This ticket should specify:
+
+- the proposed milestone name
+- the proposed use case / description for the milestone, and more specifically when tickets would be assigned to it
+- at least two situations in the past where it would have been helpful to have
+
+This is done to prevent a proliferation of milestones without expiry. It's also important, before you suggest a milestone without expiry, to ensure that very few tickets would actually be eligible. We want as few tickets to fly under the radar as possible, and being associated with a milestone that never undergoes a ticket audit (as described above) is one way for tickets to be ignored.
