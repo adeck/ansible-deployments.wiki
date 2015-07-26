@@ -8,7 +8,7 @@
 
 The general ideas underlying the structure of this repository are as follows:
 
-- Every role should be easily pluggable into any project involving these roles, which means that:
+- Every role should be easily pluggable into any project which might wish to use that role, which means that:
   - All variables should be customizable,
   - Variables pertaining to different aspects of a role should be easy to locate / override,
   - A small subset of variables are "parameters"; variables left undefined in the role itself, which necessarily vary depending on what project the role is used within, and
