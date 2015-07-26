@@ -148,5 +148,6 @@ For an ongoing milestone (one which lacks a due date), it must be approved. A ti
 - the proposed milestone name
 - the proposed use case / description for the milestone, and more specifically when tickets would be assigned to it
 - at least two situations in the past where it would have been helpful to have
+- why it can't just be a new label
 
 This is done to prevent a proliferation of milestones without expiry. It's also important, before you suggest a milestone without expiry, to ensure that very few tickets would actually be eligible. We want as few tickets to fly under the radar as possible, and being associated with a milestone that never undergoes a ticket audit (as described above) is one way for tickets to be ignored.
