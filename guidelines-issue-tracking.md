@@ -6,6 +6,9 @@
   - [Priorities](#priorities)
   - [Project Labels](#project-labels)
   - [Tasks, Jobs, and Enhancements](#tasks-jobs-and-enhancements)
+    - [Tasks](#tasks)
+    - [Jobs](#jobs)
+    - [Enhancements](#enhancements)
   - [New Labels](#new-labels)
 - [Milestones](#milestones)
   - [Current Milestones](#current-milestones)
@@ -36,14 +39,14 @@ It's a task if any of the following are true...
 - It is expected to take four or fewer hours to complete.
 - The exact steps necessary to complete it are already known. In other words, the person to whom the task is assigned does not anticipate needing to refer to any documentation to complete the given task.
 
-### Job
+### Jobs
 
 It's a task if any of the following are true...
 
 - It is expected to take two or fewer days to complete.
 - The person to whom it's assigned is knows what generally what steps they would need to take, and knows exactly what documentation they would refer to to fill in the gaps.
 
-### Enhancement
+### Enhancements
 
 It's an enhancement if any of the following are true...
 
