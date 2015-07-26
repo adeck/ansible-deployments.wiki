@@ -5,7 +5,7 @@
   - [General-Purpose Labels](#general-purpose-labels)
   - [Priorities](#priorities)
   - [Project Labels](#project-labels)
-  - [Tasks v. Enhancements](#tasks-v-enhancements)
+  - [Tasks, Jobs, and Enhancements](#tasks-jobs-and-enhancements)
   - [New Labels](#new-labels)
 - [Milestones](#milestones)
   - [Current Milestones](#current-milestones)
@@ -23,7 +23,7 @@ The priority associated with a given issue is indicated by one of the following 
 
 ## Project Labels
 
-## Tasks v. Jobs v. Enhancements
+## Tasks, Jobs, and Enhancements
 
 These categories are mutually exclusive. Whether something should be tagged as an enhancement, a job, a task, or none of the above depends on a few factors, and (most importantly) has practical implications.
 
