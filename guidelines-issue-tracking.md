@@ -125,7 +125,7 @@ It's an enhancement if any of the following are true...
 
 Ideally, we do this as little as possible, and only if there are at least four issues to which the new label would apply, and at least four issues to which the label wouldn't apply. Since the point of labels is to break the caseload of outstanding issues into smaller groups, a label that would be applicable to all issues would be just as useless as a label that would be applicable to only one or two issues; creating labels for either would rapidly lead to having so many that the issue of having too many labels would arise. Which would be silly.
 
-If you feel a new label would be useful, open an issue tagged with `issue-tracking` and `enhancement` and wait for feedback. Do **not** simply create the label.
+If you feel a new label would be useful, open an issue tagged with `issue-tracking`, `enhancement`, and `P3` and wait for feedback. Do **not** simply create the label.
 
 # Milestones
 ## Current Milestones
