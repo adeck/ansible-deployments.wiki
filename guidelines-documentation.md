@@ -11,7 +11,11 @@
 3. Sentences should be grammatically correct and proofread (so, reread from start to finish before submission) for grammar, spelling, and logic errors.
 4. Use of abbreviations is permitted for common proper names in computing (SaaS, SMTP, TCP, IP, NNTP, NTP, SSH, etc.), but not for informal phrases (FUBAR, SNAFU, PEBKAC, YOLO, etc.).
 5. Language should be overwhelmingly formal, although very occasional and brief jokes are allowed. When a joke is made, it should never make reference to any topic a [reasonable person](https://en.wikipedia.org/wiki/Reasonable_person) would be uncomfortable with their five-year-old hearing.
-6. The reader is assumed to be familiar with Ansible, Python, and programming in general. An author may assume the reader has taken at least an introductory college-level course in computer science, and is familiar with common data structures, algorithms, programming paradigms / patterns. It is also safe to assume the reader is familiar with common system administration tasks and tools (`cron`, `logrotate`, `yum`, `apt`, `bash`, `ip`). When there is debate over what tools or processes count as common, and at least one in four of the participants is unfamiliar with the process or technology, first reference to it must be made a link to further information.
+6. The reader is assumed to be familiar with Ansible, Python, and programming in general. An author may assume the reader has taken at least an introductory college-level course in computer science, and is familiar with common data structures, algorithms, programming paradigms / patterns. It is also safe to assume the reader is familiar with common system administration tasks and tools (`cron`, `logrotate`, `yum`, `apt`, `bash`, `ip`).
+7. When someone expresses unfamiliarity with a given process or technology mentioned on a given wiki page, if at least one in four of the people who participate in subsequent discussion were not familiar with the process or technology at the time the ticket was created, the referenced documentation must be updated to (at minimum) include a link to more information about the process or technology.
+  In other words...
+  
+  -  if someone has no idea what a DNS server is, and it's mentioned in the wiki page for the `bind` role, and that confused person opens up an issue ticket to ask about the wiki page.
 
 # Roles
 
