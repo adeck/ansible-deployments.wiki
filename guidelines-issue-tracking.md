@@ -43,7 +43,7 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
   </tr>
   <tr>
     <td>security</td>
-    <td>Anything that relates to the security of the code written here / the systems that code is run on. So, defense-in-depth measures, exploitable vulnerabilities, permissions and access control, privacy, anonymity, encryption, and the like. Worth noting that not every issue which relates to a security-related role should have this label; only those issues which actually relate to the security functionality of a security role should be given this label. So, a task to refactor the firewall role, for example, probably shouldn't have the `security` label.</td>
+    <td>Anything that relates to the security of the code written here / the systems that code is run on. So, defense-in-depth measures, exploitable vulnerabilities, permissions and access control, privacy, anonymity, encryption, and the like. Worth noting that not every issue which relates to a security-related role should have this label; only those issues which actually relate to the security functionality of a security role should be given this label. So, a task to simply rename variables in the firewall role, for example, probably shouldn't have the `security` label.</td>
   </tr>
   <tr>
     <td>testing</td>
