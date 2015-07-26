@@ -30,6 +30,10 @@ Without further ado...
 2. Raw tab characters, `\t`, should not be present anywhere. Most languages support the `\t` escape sequence if it is necessary, including bash (via interpolated strings; specifically `$'\t'` should work).
 3. No line (including empty lines) should contain trailing whitespace.
 4. Indenting at each level should be two (2) spaces. Except in python, in which case you may use four spaces if PEP compliance is really that important to you. But if you choose to go with PEP over this guide, I award you no points, and may god have mercy on your soul.
+5. You must put whitespace (specifically, one space) separating each operand from its adjacent operator. The `=` sign is an operator; it's the assignment operator. Similarly, a space must separate an `if` or `elif` from its conditional block, a space must also separate the first character of a comment from its "begin comment" operator, and (if a multiline comment) a space must separate the last character of the comment from its "end comment" operator.
+6. Comments should always be on their own lines. They should precede the code they're documenting.
+7. Comments cannot replace issues in the issue tracker, or documentation in the wiki. The words `FIXME` and `TODO` should not appear anywhere in code pushed to `master`. This does **not** mean to simply delete them before committing; it means that you should create issue tickets instead, and in the comment where you would put a `TODO` or a `FIXME`, you provide a link to the related ticket. When you fix the problem, close the ticket, and remove the line.
+8. Comments must be grammatically and factually correct.
 
 ## Ansible-Specific
 
@@ -47,4 +51,4 @@ Without further ado...
          yum: name=gcc state=present
 
 2. Packages should always be either `present` or `absent`; use of `latest` must be approved on a case-by-case basis, and should only be used in security hardening contexts. Where possible, package versioning should be left up to the person running the play, not the one writing the role. Naturally the line may become somewhat blurred in a role for `spacewalk`, `aptly`, `pkgng`, etc. and that will be taken into account for such roles.
-3. Any plaintext / config files managed by ansible should begin with an `{{ ansible_managed}}` comment if they are going to be copied to the remote.
+3. Any plaintext / config files managed by ansible should begin with an `{{ ansible_managed }}` comment if they are going to be copied to the remote.
