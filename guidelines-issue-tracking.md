@@ -16,10 +16,48 @@
 
 # How to Use This Document
 
+This is a living document; anytime the list of labels or milestones is modified, or the way they're used changes, this must be changed to reflect that. The issue tracker, along with the wiki and the code itself, is one of the most important components. Without a consistent and standards-based use of the issue tracker, things will rapidly go downhill.
+
 # Labels
 
 ## General-Purpose Labels
 
+While how to use most of these should hopefully be obvious, for clarity's sake their use is documented here.
+
+<table>
+  <tr>
+    <th>Label</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>clean-code</td>
+    <td>Any ticket which relates to [refactoring](https://en.wikipedia.org/wiki/Code_refactoring) code, changing the existing [coding guidelines](guidelines-coding), or which otherwise relates to making the codebase more readable / maintainable.</td>
+  </tr>
+  <tr>
+    <td>documentation</td>
+    <td>For all tickets relating to documentation or the wiki.</td>
+  </tr>
+  <tr>
+    <td>issue-tracking</td>
+    <td>For all tickets related to issue tracking, the specific issue-tracking system in use, the way it's used, the the [issue tracking wiki page](#guidelines-issue-tracking) that you're currently reading, or any of the topics covered herein.</td>
+  </tr>
+  <tr>
+    <td>security</td>
+    <td>Anything that relates to the security of the code written here / the systems that code is run on. So, defense-in-depth measures, exploitable vulnerabilities, permissions and access control, privacy, anonymity, encryption, and the like. Worth noting that not every issue which relates to a security-related role should have this label; only those issues which actually relate to the security functionality of a security role should be given this label. So, a task to refactor the firewall role, for example, probably shouldn't have the `security` label.</td>
+  </tr>
+  <tr>
+    <td>testing</td>
+    <td>Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels.</td>
+  </tr>
+  <tr>
+    <td>wontfix</td>
+    <td>This should go on any closed ticket which has not been resolved, but for which there is no plan for resolution; issues being put off indefinitely. This is to be used primarily for feature requests, and for it to be applied to any other type of ticket requires a five day grace period during which the issue is labeled `may-not-fix` before being closed and given this label.</td>
+  </tr>
+  <tr>
+    <td>may-not-fix</td>
+    <td>If an issue is not a feature request, it may not be closed or assigned the `wontfix` label until it has had the `may-not-fix` label for five days. The person assigning this label must comment as to the reason when they assign the label. During the five subsequent days, if no one disagrees with the designation or removes the tag, the issue should be labeled `wontfix` and closed.</td>
+  </tr>
+</table>
 ## Priorities
 
 The priority associated with a given issue is indicated by one of the following labels. While the exact priority of a given issue can be difficult or impossible to determine, it is useful to be able to group 
