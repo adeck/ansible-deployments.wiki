@@ -22,12 +22,14 @@ Everything else in this document can be understood within that framework.
 
 # Overall Structure
 
+```
 .
 ├── README.md
 ├── lib.sh
 ├── projects/
 └── shared/
     └── roles/
+```
 
 # Project Structure
 
