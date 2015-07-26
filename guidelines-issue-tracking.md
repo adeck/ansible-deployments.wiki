@@ -39,7 +39,7 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
   </tr>
   <tr>
     <td>issue-tracking</td>
-    <td>For all tickets related to issue tracking, the specific issue-tracking system in use, the way it's used, the the <a href="guidelines-issue-tracking">issue tracking wiki page</a> that you're currently reading, or any of the topics covered herein.</td>
+    <td>For all tickets related to issue tracking, the specific issue-tracking system in use, the way it's used, the <a href="guidelines-issue-tracking">issue tracking wiki page</a> that you're currently reading, or any of the topics covered herein.</td>
   </tr>
   <tr>
     <td>security</td>
