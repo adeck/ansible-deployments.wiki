@@ -42,7 +42,7 @@ Everything else in this document can be understood within that framework.
         └── ...
 ```
 
-The `shared` directory is for any resources that would be shared across projects. At the moment, that only includes roles but, as the repo matures, support for sharing further resources may be added to this specification. Apart from `README.md`, you'll notice all of the filenames are lowercase and contain no spaces. This is intentional. As with variables, files / directories are named using [`lower_snake_case`](https://en.wikipedia.org/wiki/Snake_case), and limited to lowercase alphanumerics (`[a-z0-9]`), underscores (`_`), and full stops (`.`).
+The `shared` directory is for any resources that would be shared across projects. At the moment, that only includes roles but, as the repo matures, support for sharing further resources may be added to this specification. Apart from `README.md`, you'll notice all of the filenames are lowercase and contain no spaces. This is intentional. As with variables, files / directories are named using [`lower_snake_case`][snake-case], and limited to lowercase alphanumerics (`[a-z0-9]`), underscores (`_`), and full stops (`.`).
 
 The `projects` directory contains a single directory for each project, as defined below.
 
@@ -110,4 +110,5 @@ For more information on how `vars/extern` is to be used, see the document on [Ho
 [role]: #role-structure
 [functions]: #compliance-functions
 [tree]: http://linux.die.net/man/1/tree
+[snake-case]: https://en.wikipedia.org/wiki/Snake_case
 [inventory-vars]: https://github.com/ansible/ansible/issues/8281#issuecomment-50089754
