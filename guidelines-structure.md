@@ -72,7 +72,7 @@ As may be expected, the `group_vars` directory behaves as it normally does in an
 
 The `roles` directory should contain only symlinks to directories in the `shared/roles` directory of this repo. The `plays` directory should contain playbooks, and the `inventory` directory should contain inventory files (which, pivotally, **do not** contain variable assignments, only group membership).
 
-You will notice that there are no places to specify `host_vars`. This is intentional; `host_vars` should be specific to physical machines, and this repository aims to be agnostic with respect to the end user. See the document on [How to Run a Deployment](how-to-run-a-deployment).
+You will notice that there are no places to specify `host_vars`. This is intentional; `host_vars` should be specific to physical machines, and this repository aims to be agnostic with respect to the end user. For more information, see the document on [How to Run a Deployment](how-to-run-a-deployment).
 
 # Role Structure
 
