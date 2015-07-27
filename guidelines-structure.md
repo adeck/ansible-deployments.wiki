@@ -1,9 +1,18 @@
 # Repo Structure Guidelines Index
 
+- [Notations Used in This Document](#notations-used-in-this-document)
 - [Goals](#goals)
 - [Overall Structure](#overall-structure)
 - [Project Structure](#project-structure)
+- [Role Structure](#role-structure)
 - [Compliance Functions](#compliance-functions)
+
+# Notations Used in This Document
+
+Whenever a directory tree is shown, it is shown in [`tree`](http://linux.die.net/man/1/tree)'s output format, with a few notable exceptions.
+
+- All directories are suffixed with a `/` character, all symbolic links are suffixed with an `@`, and all regular files lack a suffix.
+- If and only if a directory has `...` as a child it is permissible for that directory to have children not listed. Usually, it should be relatively obvious when this would be the case for a directory, but it is equally important to note when it would **not** be the case. If a directory should only contain symlinks, `...` may be suffixed with an `@`, otherwise a directory may contain files, directories, or symlinks.
 
 # Goals
 
@@ -27,18 +36,41 @@ Everything else in this document can be understood within that framework.
 ├── README.md
 ├── lib.sh
 ├── projects/
-|   ├── ...
-|   ⋮
 |   └── ...
 └── shared/
     └── roles/
-        ├── ...
-        ⋮
         └── ...
 ```
 
+The `shared` directory is for any resources that would be shared across projects. At the moment, that only includes roles but, as the repo matures, support for sharing further resources may be added to this specification. Apart from `README.md`, you'll notice all of the filenames are lowercase and contain no spaces. This is intentional. As with variables, files / directories are named using [`lower_snake_case`](https://en.wikipedia.org/wiki/Snake_case), and limited to lowercase alphanumerics (`[a-z0-9]`), underscores (`_`), and full stops (`.`).
 
+The `projects` directory contains a single directory for each project, as defined below.
 
 # Project Structure
+
+Within the context of this repo, a `project` is a collection of playbooks, roles, and groups intended to accomplish a given goal. Playbooks and groups are unique to projects. Roles, however, are shared between multiple projects. This is what a person would normally think of as an "ansible project", with the simple caveats that:
+
+- It shares its roles entirely with other projects.
+- It conforms to a very specific set of constraints, as outlined below.
+
+Specifically, the directory structure is as follows (directories should be omitted if they would be empty):
+
+```
+.
+├── plays/
+|   └── ...
+├── inventory/
+|   └── ...
+├── group_vars/
+|   └── ...
+├── host_vars/
+|   └── ...
+└── roles/
+|   └── ...
+```
+
+# Role Structure
+
+A `role` within the context of this repo is a collection 
 
 # Compliance Functions
