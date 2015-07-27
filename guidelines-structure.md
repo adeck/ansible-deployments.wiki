@@ -1,6 +1,6 @@
 # Repo Structure Guidelines Index
 
-- [Notation Used in This Document](#notation-used-in-this-document)
+- [Notation Used in This Document][notation]
 - [Goals][goals]
 - [Overall Structure][overall]
 - [Project Structure][project]
@@ -104,6 +104,7 @@ For more information on how `vars/extern` is to be used, see the document on [Ho
 
 # Compliance Functions
 
+[notation]: #notation-used-in-this-document
 [goals]: #goals
 [overall]: #overall-structure
 [project]: #project-structure
