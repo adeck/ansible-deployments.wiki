@@ -29,7 +29,7 @@
 13. Octal numbers are indicated by prefixing them with `0`.
 14. Binary numbers are indicated by indicating that they are binary in the surrounding text.
 15. Unless explicitly designated otherwise by one of the means stated above, all numbers are assumed to be normal decimal numbers.
-16. Links must be [reference-style links][links].
+16. Links must be [reference-style links][links], and the list of reference-to-link mappings should be at the end of the document (to make it easy to find, modify).
 
 # Roles
 
