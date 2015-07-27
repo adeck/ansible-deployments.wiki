@@ -1,8 +1,8 @@
 # Documentation Guidelines Index
 
-- [All Documentation](#all-documentation)
-- [Roles](#roles)
-- [Projects](#projects)
+- [All Documentation][all]
+- [Roles][roles]
+- [Projects][projects]
 
 # All Documentation
 
@@ -39,4 +39,7 @@
 
 1. All projects must have an associated document under `projects-<PROJECT_NAME>`, where `<PROJECT_NAME>` is the name of the project.
 
+[all]: #all-documentation
+[roles]: #roles
+[projects]: #projects
 [links]: http://daringfireball.net/projects/markdown/syntax#link
