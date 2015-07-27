@@ -13,3 +13,4 @@ If you're new, and want to help, there are some important [guidelines](guideline
 ## Just browsing? Want to use any of this?
 
 The two places you'll want to start are [projects](projects) and [roles](roles). To make it easier to navigate the repo, it's also strongly recommended you read [the repo structure guidelines](guidelines-structure).
+
