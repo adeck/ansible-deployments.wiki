@@ -50,6 +50,14 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
     <td>Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; in other words, if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels.</td>
   </tr>
   <tr>
+    <td>in-progress</td>
+    <td>There should only be one ticket labeled in-progress for each person. As the label suggests, it means the ticket is being worked on by the person to whom it's assigned. More specifically, it means the person to whom it's been assigned will not be able to work on other tickets until they've done with this one; so, it shouldn't be temporarily removed just because someone's using the bathroom or sleeping. Should only be removed when a ticket is closed, or if the asignee has switched to another ticket (for whatever reason).</td>
+  </tr>
+  <tr>
+    <td>on-deck</td>
+    <td>Indicates that this ticket is on the radar of the assignee, and that once the assignee has completed their current `in-progress` task, this is one of the tasks they've decided to take on. Essentially, the assignee has called "dibs". That having been said, if they don't close it, they have to deal with that shame.</td>
+  </tr>
+  <tr>
     <td>wontfix</td>
     <td>This should go on any closed ticket which has not been resolved, but for which there is no plan for resolution; issues being put off indefinitely. This is to be used primarily for feature requests, and for it to be applied to any other type of ticket requires a five day grace period during which the issue is labeled `may-not-fix` before being closed and given this label.</td>
   </tr>
@@ -58,6 +66,7 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
     <td>If an issue is not a feature request, it may not be closed or assigned the `wontfix` label until it has had the `may-not-fix` label for five days. The person assigning this label must comment as to the reason when they assign the label. During the five subsequent days, if no one disagrees with the designation or removes the tag, the issue should be labeled `wontfix` and closed.</td>
   </tr>
 </table>
+
 ## Priorities
 
 The priority associated with a given issue is indicated by one of the following mint-green labels. While the exact priority of a given issue can be difficult or impossible to determine, it is useful to be able to group tasks by generally how important they are and, correspondingly, how much effort should be expended on them. Hopefully the below table will clear up any questions.
