@@ -77,7 +77,7 @@ The `roles` directory should contain only symlinks to directories in the `shared
 
 `template.ini` is the inventory file developers of the project are using, exception with only group definitions, and comments saying `# insert hosts here` where the hosts would be listed. The idea being that an end user could simply copy `template.ini`, replace the `# insert hosts here` comments with their list of hosts, define `host_vars`, and everything would work out of the box.
 
-For more information on how the inventory and `host_vars` should be handled, see the document on [How to Run a Deployment](how-to-run-a-deployment).
+For more information on how the inventory and `host_vars` should be handled, see the document on [How to Run a Deployment][howto-deploy].
 
 # Role Structure
 
@@ -100,7 +100,7 @@ For more information on how the inventory and `host_vars` should be handled, see
 
 The omission of `defaults` and `meta` is intentional. `defaults` is omitted because it only loads `defaults/main.yml`, which means that it is impossible in the `defaults` directory to split variables into multiple files / organize by category. As such, the current solution is to `vars_files` include all the files under `vars/defaults` within `tasks/main.yml`, and then `vars_files` all the files in `vars/extern/` (which should not be defined in the repo, because it is only necessary if a user wants to override a default that should never need to be overridden. It is a convenience provided to the end-user which repo developers should never need to use).
 
-For more information on how `vars/extern` is to be used, see the document on [How to Run a Deployment](how-to-run-a-deployment).
+For more information on how `vars/extern` is to be used, see the document on [How to Run a Deployment][howto-deploy].
 
 # Compliance Functions
 
@@ -112,3 +112,4 @@ For more information on how `vars/extern` is to be used, see the document on [Ho
 [tree]: http://linux.die.net/man/1/tree
 [snake-case]: https://en.wikipedia.org/wiki/Snake_case
 [inventory-vars]: https://github.com/ansible/ansible/issues/8281#issuecomment-50089754
+[howto-deploy]: how-to-run-a-deployment
