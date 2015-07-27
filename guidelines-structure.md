@@ -51,7 +51,7 @@ The `projects` directory contains a single directory for each project, as define
 Within the context of this repo, a `project` is a collection of playbooks, roles, and groups intended to accomplish a given goal. Playbooks and groups are unique to projects. Roles, however, are shared between multiple projects. This is what a person would normally think of as an "ansible project", with the simple caveats that:
 
 - It shares its roles entirely with other projects.
-- It conforms to a very specific set of constraints, as outlined below.
+- It conforms to a relatively strict set of constraints, as outlined below.
 
 Specifically, the directory structure is as follows (directories should be omitted if they would be empty):
 
@@ -60,19 +60,21 @@ Specifically, the directory structure is as follows (directories should be omitt
 ├── plays/
 |   └── ...
 ├── inventory/
-|   └── ...
-├── group_vars/
-|   └── .../
-|       └── ...
+|   ├── template.ini
+|   └── group_vars/
+|       └── .../
+|           └── ...
 └── roles/
 |   └── ...@
 ```
 
-As may be expected, the `group_vars` directory behaves as it normally does in an ansible deployment, and should be used similarly. Directories should be used for each group's entry in `group_vars`, so that the vars for each group are further separated by category, and are all suffixed with `.yml` (making it that much easier for text editors to automatically highlight).
+As may be expected, the `inventory` and `group_vars` directories behave as they normally do in an ansible deployment, and should be used similarly; inventory files should go directly under `inventory`, beside `group_vars` and `host_vars` (although inventory files other than template.ini, and `host_vars`, should never be pushed to the repository). Directories should be used for each group's entry in `group_vars`, so that the vars for each group are further separated by category, and are all suffixed with `.yml` (making it that much easier for text editors to automatically highlight).
+
+**NOTE:** While placing the `group_vars` and `host_vars` directory beside inventory files in their own directory, rather than keeping them alongside the playbooks, is unusual, it is [written into the ansible](http://docs.ansible.com/ansible/intro_inventory.html#splitting-out-host-and-group-specific-data). Which means that, once you've specified the inventory file to use via `-i inventory/<FILE>`, you don't need to pass any other options to account for the `group_vars` or `host_vars` locations.
 
 The `roles` directory should contain only symlinks to directories in the `shared/roles` directory of this repo. The `plays` directory should contain playbooks, and the `inventory` directory should contain inventory files (which, pivotally, **do not** contain variable assignments, only group membership).
 
-You will notice that there are no places to specify `host_vars`. This is intentional; `host_vars` should be specific to physical machines, and this repository aims to be agnostic with respect to the end user. For more information, see the document on [How to Run a Deployment](how-to-run-a-deployment).
+Inventory files, and `host_vars`, should be specific to physical machines, and this repository aims to be agnostic with respect to the end user. For more information on how the inventory and `host_vars` should be handled, see the document on [How to Run a Deployment](how-to-run-a-deployment).
 
 # Role Structure
 
@@ -82,7 +84,6 @@ You will notice that there are no places to specify `host_vars`. This is intenti
 |   ├── main.yml
 |   └── ...
 ├── handlers/
-|   ├── main.yml
 |   └── ...
 ├── vars/
 |   └── defaults/
@@ -94,6 +95,8 @@ You will notice that there are no places to specify `host_vars`. This is intenti
     └── ...
 ```
 
-The omission of `defaults` and `meta` is intentional. `defaults` is omitted because it only loads `defaults/main.yml`, which means that it is impossible in the `defaults` directory to split variables into multiple files / organize by category. As such, the current solution is to include all the files under `vars/defaults` by defining a variable `<ROLE>_defaults` in `vars/defaults/main.yml`, and then loading each vars file in that list variable.
+The omission of `defaults` and `meta` is intentional. `defaults` is omitted because it only loads `defaults/main.yml`, which means that it is impossible in the `defaults` directory to split variables into multiple files / organize by category. As such, the current solution is to `vars_files` include all the files under `vars/defaults` within `tasks/main.yml`, and then `vars_files` all the files in `vars/extern/` (which should not be defined in the repo, because it is only necessary if a user wants to override a default that should never need to be overridden. It is a convenience provided to the end-user which repo developers should never need to use).
+
+For more information on how `vars/extern` is to be used, see the document on [How to Run a Deployment](how-to-run-a-deployment).
 
 # Compliance Functions
