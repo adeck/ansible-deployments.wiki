@@ -76,4 +76,16 @@ You will notice that there are no places to specify `host_vars`. This is intenti
 
 # Role Structure
 
+```
+.
+├── tasks/
+├── handlers/
+├── vars/
+├── files/
+├── templates/
+├── /
+├── vars/
+└── tasks/
+```
+
 # Compliance Functions
