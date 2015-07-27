@@ -76,6 +76,8 @@ The `roles` directory should contain only symlinks to directories in the `shared
 
 Inventory files, and `host_vars`, should be specific to physical machines, and this repository aims to be agnostic with respect to the end user. For more information on how the inventory and `host_vars` should be handled, see the document on [How to Run a Deployment](how-to-run-a-deployment).
 
+`template.ini` is the inventory file developers of the project are using, exception with only group definitions, and comments saying `# insert hosts here` where the hosts would be listed. The idea being that an end user could simply copy `template.ini`, replace the `# insert hosts here` comments with their list of hosts, define `host_vars`, and everything would work out of the box.
+
 # Role Structure
 
 ```
