@@ -1,6 +1,6 @@
 # Guidelines Index
 
-- [What Should I Read?](#what-should-i-read)
+- [What Should I Read?][to-read]
 - [Current List of Guidelines](#current-list-of-guidelines)
 
 # What Should I Read?
@@ -16,3 +16,5 @@ If you just want to use the code / understand where everything is and how it's o
 - [Testing](guidelines-testing)
 - [Documentation](guidelines-documentation)
 - [Issue Tracking](guidelines-issue-tracking)
+
+[to-read]: #what-should-i-read
