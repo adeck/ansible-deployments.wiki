@@ -11,7 +11,7 @@
 2. In lieu of a normal directory structure, pages are disambiguated into categories by prefixes. The page you're currently reading, for example, falls under the `guidelines` category, and covers `documentation`, so it is named `guidelines-documentation`. However, its topic is "Documentation Guidelines". The name and topic do not need to share the same words, but the name should reflect the topic in a meaningful way.
 3. Sentences should be grammatically correct and proofread (so, reread from start to finish before submission) for grammar, spelling, and logic errors.
 4. Use of abbreviations is permitted for common proper names in computing (SaaS, SMTP, TCP, IP, NNTP, NTP, SSH, etc.), but not for informal phrases (FUBAR, SNAFU, PEBKAC, YOLO, etc.).
-5. Language should be overwhelmingly formal, although very occasional and brief jokes are allowed. When a joke is made, it should never make reference to any topic a [reasonable person](https://en.wikipedia.org/wiki/Reasonable_person) would be uncomfortable with their five-year-old hearing.
+5. Language should be overwhelmingly formal, although very occasional and brief jokes are allowed. When a joke is made, it should never make reference to any topic a [reasonable person][reasonable-person] would be uncomfortable with their five-year-old hearing.
 6. The reader is assumed to be familiar with Ansible, Python, and programming in general. An author may assume the reader has taken at least an introductory college-level course in computer science, and is familiar with common data structures, algorithms, programming paradigms / patterns. It is also safe to assume the reader is familiar with common system administration tasks and tools (`cron`, `logrotate`, `yum`, `apt`, `bash`, `ip`).
 7. When someone expresses unfamiliarity with a given process or technology mentioned on a given wiki page, if at least one in four of the people who participate in subsequent discussion were not familiar with the process or technology at the time the ticket was created, the referenced documentation must be updated to (at minimum) include a link to more information about the process or technology.
   
@@ -42,4 +42,5 @@
 [all]: #all-documentation
 [roles]: #roles
 [projects]: #projects
+[reasonable-person]: https://en.wikipedia.org/wiki/Reasonable_person
 [links]: http://daringfireball.net/projects/markdown/syntax#link
