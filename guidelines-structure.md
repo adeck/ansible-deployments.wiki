@@ -1,15 +1,15 @@
 # Repo Structure Guidelines Index
 
 - [Notation Used in This Document](#notation-used-in-this-document)
-- [Goals](#goals)
-- [Overall Structure](#overall-structure)
-- [Project Structure](#project-structure)
-- [Role Structure](#role-structure)
-- [Compliance Functions](#compliance-functions)
+- [Goals][goals]
+- [Overall Structure][overall]
+- [Project Structure][project]
+- [Role Structure][role]
+- [Compliance Functions][functions]
 
 # Notation Used in This Document
 
-Whenever a directory tree is shown, it is shown in [`tree`](http://linux.die.net/man/1/tree)'s output format, with a few notable exceptions.
+Whenever a directory tree is shown, it is shown in [`tree`][tree]'s output format, with a few notable exceptions.
 
 - All directories are suffixed with a `/` character, all symbolic links are suffixed with an `@`, and all regular files lack a suffix.
 - If and only if a directory has `...` as a child it is permissible for that directory to have children not listed. Usually, it should be relatively obvious when this would be the case for a directory, but it is equally important to note when it would **not** be the case. If a directory should only contain symlinks, `...` is suffixed with an `@`. If a directory should only contain directories, `...` is suffixed with a `/`. Otherwise a directory may contain files, directories, or symlinks.
@@ -58,6 +58,7 @@ Specifically, the directory structure is as follows (directories should be omitt
 ```
 .
 ├── plays/
+|   ├── roles@ -> ../roles
 |   └── ...
 ├── inventory/
 |   ├── template.ini
@@ -65,12 +66,12 @@ Specifically, the directory structure is as follows (directories should be omitt
 |       └── .../
 |           └── ...
 └── roles/
-|   └── ...@
+    └── ...@
 ```
 
 As may be expected, the `inventory` and `group_vars` directories behave as they normally do in an ansible deployment, and should be used similarly; inventory files should go directly under `inventory`, beside `group_vars` and `host_vars` (although inventory files other than template.ini, and `host_vars`, should never be pushed to the repository). Directories should be used for each group's entry in `group_vars`, so that the vars for each group are further separated by category, and are all suffixed with `.yml` (making it that much easier for text editors to automatically highlight).
 
-**NOTE:** While placing the `group_vars` and `host_vars` directory beside inventory files in their own directory, rather than keeping them alongside the playbooks, is unusual, it is [written into the ansible](http://docs.ansible.com/ansible/intro_inventory.html#splitting-out-host-and-group-specific-data). Which means that, once you've specified the inventory file to use via `-i inventory/<FILE>`, you don't need to pass any other options to account for the `group_vars` or `host_vars` locations.
+**NOTE:** While placing the `group_vars` and `host_vars` directory beside inventory files in their own directory, rather than keeping them alongside the playbooks, is unusual, it is [written into ansible][inventory-vars]. Which means that, once you've specified the inventory file to use via `-i inventory/<FILE>`, you don't need to pass any other options to account for the `group_vars` or `host_vars` locations.
 
 The `roles` directory should contain only symlinks to directories in the `shared/roles` directory of this repo. The `plays` directory should contain playbooks, and the `inventory` directory should contain inventory files (which, pivotally, **do not** contain variable assignments, only group membership).
 
@@ -102,3 +103,11 @@ The omission of `defaults` and `meta` is intentional. `defaults` is omitted beca
 For more information on how `vars/extern` is to be used, see the document on [How to Run a Deployment](how-to-run-a-deployment).
 
 # Compliance Functions
+
+[goals]: #goals
+[overall]: #overall-structure
+[project]: #project-structure
+[role]: #role-structure
+[functions]: #compliance-functions
+[tree]: http://linux.die.net/man/1/tree
+[inventory-vars]: https://github.com/ansible/ansible/issues/8281#issuecomment-50089754
