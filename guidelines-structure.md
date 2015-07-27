@@ -12,7 +12,7 @@
 Whenever a directory tree is shown, it is shown in [`tree`](http://linux.die.net/man/1/tree)'s output format, with a few notable exceptions.
 
 - All directories are suffixed with a `/` character, all symbolic links are suffixed with an `@`, and all regular files lack a suffix.
-- If and only if a directory has `...` as a child it is permissible for that directory to have children not listed. Usually, it should be relatively obvious when this would be the case for a directory, but it is equally important to note when it would **not** be the case. If a directory should only contain symlinks, `...` may be suffixed with an `@`, otherwise a directory may contain files, directories, or symlinks.
+- If and only if a directory has `...` as a child it is permissible for that directory to have children not listed. Usually, it should be relatively obvious when this would be the case for a directory, but it is equally important to note when it would **not** be the case. If a directory should only contain symlinks, `...` is suffixed with an `@`. If a directory should only contain directories, `...` is suffixed with a `/`. Otherwise a directory may contain files, directories, or symlinks.
 
 # Goals
 
@@ -62,15 +62,18 @@ Specifically, the directory structure is as follows (directories should be omitt
 ├── inventory/
 |   └── ...
 ├── group_vars/
-|   └── ...
-├── host_vars/
-|   └── ...
+|   └── .../
+|       └── ...
 └── roles/
-|   └── ...
+|   └── ...@
 ```
 
-# Role Structure
+As may be expected, the `group_vars` directory behaves as it normally does in an ansible deployment, and should be used similarly. Directories should be used for each group's entry in `group_vars`, so that the vars for each group are further separated by category, and are all suffixed with `.yml` (making it that much easier for text editors to automatically highlight).
 
-A `role` within the context of this repo is a collection 
+The `roles` directory should contain only symlinks to directories in the `shared/roles` directory of this repo. The `plays` directory should contain playbooks, and the `inventory` directory should contain inventory files (which, pivotally, **do not** contain variable assignments, only group membership).
+
+You will notice that there are no places to specify `host_vars`. This is intentional; `host_vars` should be specific to physical machines, and this repository aims to be agnostic with respect to the end user. See the document on [How to Run a Deployment](how-to-run-a-deployment).
+
+# Role Structure
 
 # Compliance Functions
