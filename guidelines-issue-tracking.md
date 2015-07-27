@@ -109,6 +109,8 @@ These categories are mutually exclusive. Whether something should be tagged as a
 
 Only an actual collaborator on the repo should be able to mark something as a `task` or `job`. This is the case because knowing whether something is doable, how long it should take, and who it should be assigned to, can only be done by someone who has a solid understanding of the codebase.
 
+Additionally, the labeling should not change unless substantially new information comes to light. For example, something shouldn't go from a `job` to a `task` simply because you've put 16 hours into it and have fewer than four hours left of work; that still counts as at least a `job`, and will continue to be one even when closed.
+
 ### Tasks
 
 It's a task if any of the following are true...
