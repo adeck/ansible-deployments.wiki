@@ -29,6 +29,7 @@
 13. Octal numbers are indicated by prefixing them with `0`.
 14. Binary numbers are indicated by indicating that they are binary in the surrounding text.
 15. Unless explicitly designated otherwise by one of the means stated above, all numbers are assumed to be normal decimal numbers.
+16. Links must be [reference-style links][links].
 
 # Roles
 
@@ -37,3 +38,5 @@
 # Projects
 
 1. All projects must have an associated document under `projects-<PROJECT_NAME>`, where `<PROJECT_NAME>` is the name of the project.
+
+[links]: http://daringfireball.net/projects/markdown/syntax#link
