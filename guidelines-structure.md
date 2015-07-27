@@ -79,13 +79,21 @@ You will notice that there are no places to specify `host_vars`. This is intenti
 ```
 .
 ├── tasks/
+|   ├── main.yml
+|   └── ...
 ├── handlers/
+|   ├── main.yml
+|   └── ...
 ├── vars/
+|   └── defaults/
+|       ├── main.yml
+|       └── ...
 ├── files/
-├── templates/
-├── /
-├── vars/
-└── tasks/
+|   └── ...
+└── templates/
+    └── ...
 ```
+
+The omission of `defaults` and `meta` is intentional. `defaults` is omitted because it only loads `defaults/main.yml`, which means that it is impossible in the `defaults` directory to split variables into multiple files / organize by category. As such, the current solution is to include all the files under `vars/defaults` by defining a variable `<ROLE>_defaults` in `vars/defaults/main.yml`, and then loading each vars file in that list variable.
 
 # Compliance Functions
