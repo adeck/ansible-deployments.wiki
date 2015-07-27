@@ -1,13 +1,13 @@
 # Repo Structure Guidelines Index
 
-- [Notations Used in This Document](#notations-used-in-this-document)
+- [Notation Used in This Document](#notation-used-in-this-document)
 - [Goals](#goals)
 - [Overall Structure](#overall-structure)
 - [Project Structure](#project-structure)
 - [Role Structure](#role-structure)
 - [Compliance Functions](#compliance-functions)
 
-# Notations Used in This Document
+# Notation Used in This Document
 
 Whenever a directory tree is shown, it is shown in [`tree`](http://linux.die.net/man/1/tree)'s output format, with a few notable exceptions.
 
