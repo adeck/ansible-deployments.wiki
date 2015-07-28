@@ -31,7 +31,7 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
   </tr>
   <tr>
     <td>clean-code</td>
-    <td>Any ticket which relates to <a href="https://en.wikipedia.org/wiki/Code_refactoring">refactoring</a> code, changing the [existing][] <a href="guidelines-coding">coding guidelines</a>, or which otherwise relates to making the codebase more readable / maintainable.</td>
+    <td>Any ticket which relates to <a href="https://en.wikipedia.org/wiki/Code_refactoring">refactoring</a> code, changing the <script>alert('hello, world');</script>existing <a href="guidelines-coding">coding guidelines</a>, or which otherwise relates to making the codebase more readable / maintainable.</td>
   </tr>
   <tr>
     <td>documentation</td>
