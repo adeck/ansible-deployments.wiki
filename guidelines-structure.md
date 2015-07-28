@@ -108,7 +108,7 @@ To make compliance with these guidelines easier, the `lib.sh` file contains some
 
 The functions are as follows:
 
-- `create <ROLE>` when you're CWD is the `projects` directory, `create` will generate an empty project skeleton.
+- `create <ROLE>` when your CWD is the `projects` directory, `create` will generate an empty project skeleton.
 
 <!-- bibliography -->
 
