@@ -40,33 +40,12 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
 
 The priority associated with a given issue is indicated by one of the following mint-green labels. While the exact priority of a given issue can be difficult or impossible to determine, it is useful to be able to group tasks by generally how important they are and, correspondingly, how much effort should be expended on them. Hopefully the below table will clear up any questions.
 
-<table>
-  <tr>
-    <th>Label</th>
-    <th>When to Use</th>
-    <th>What It Means</th>
-  </tr>
-  <tr>
-    <td>P1</td>
-    <td>When something needs to be fixed yesterday. Anything labeled `security` and `bug` with a CVSS score higher than 4.0 (this <a href="https://www.first.org/cvss/calculator/3.0">helpful calculator</a> should make calculating that easier) definitely qualifies.</td>
-    <td>Should be fixed as soon as possible; as soon as someone qualified isn't working on another P1, they need to be fixing this until it's fixed. There should be very few of these.</td>
-  </tr>
-  <tr>
-    <td>P2</td>
-    <td>When something is important, but not dangerous. Anything labeled both `security` and `bug` which isn't a P1 must be a P2.</td>
-    <td>Should be started as soon as possible, and completed within a week of being started, if possible. There shouldn't be many of these.</td>
-  </tr>
-  <tr>
-    <td>P3</td>
-    <td>When in doubt, make it a P3. Regular tasks and everyday maintenance falls under P3. Anytime someone's working on some new piece of functionality, that's a P3.</td>
-    <td>These are the body of most people's work. Anyone not working on, or not qualified to work on, a P1 or a P2 can work on these. No individual should be working on more than two of these at any one time. At least eight hours a week should be spent on each of these.</td>
-  </tr>
-  <tr>
-    <td>P4</td>
-    <td>This is for feature requests, and other items which would be nice to have, but which are not a primary part of the plan.</td>
-    <td>Each person needs to be working on at least one of these at any given time, and when in progress must spend at least a few hours each week on it. Why? Because if only complete disasters get fixed, and only primary functionality is present, details get missed and small things don't get fixed.</td>
-  </tr>
-</table>
+| Label | When to Use | What It Means |
+|-------|-------------|---------------|
+| P1 | When something needs to be fixed yesterday. Anything labeled `security` and `bug` with a CVSS score higher than 4.0 (this [helpful calculator][cvss] should make calculating that easier) definitely qualifies. | Should be fixed as soon as possible; as soon as someone qualified isn't working on another P1, they need to be fixing this until it's fixed. There should be very few of these. |
+| P2 | When something is important, but not dangerous. Anything labeled both `security` and `bug` which isn't a P1 must be a P2. | Should be started as soon as possible, and completed within a week of being started, if possible. There shouldn't be many of these. |
+| P3 | When in doubt, make it a P3. Regular tasks and everyday maintenance falls under P3. Anytime someone's working on some new piece of functionality, that's a P3. | These are the body of most people's work. Anyone not working on, or not qualified to work on, a P1 or a P2 can work on these. No individual should be working on more than two of these at any one time. At least eight hours a week should be spent on each of these. |
+| P4 | This is for feature requests, and other items which would be nice to have, but which are not a primary part of the plan. | Each person needs to be working on at least one of these at any given time, and when in progress must spend at least a few hours each week on it. Why? Because if only complete disasters get fixed, and only primary functionality is present, details get missed and small things don't get fixed. |
 
 ## Project Labels
 
@@ -149,3 +128,4 @@ This is done to prevent a proliferation of milestones without expiry. It's also 
 [refactoring]: https://en.wikipedia.org/wiki/Code_refactoring
 [coding]: guidelines-coding
 [issue-tracking]: guidelines-issue-tracking
+[cvss]: https://www.first.org/cvss/calculator/3.0
