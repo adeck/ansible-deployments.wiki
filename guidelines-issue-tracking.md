@@ -4,7 +4,7 @@
 |-------|--------|-------|
 | hello |
  world 
-| how's |
+| how's 
 | life | today | |
 
 - [How to Use This Document][howto-use]
