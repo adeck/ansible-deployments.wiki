@@ -104,7 +104,11 @@ For more information on how `vars/extern` is to be used, see the document on [Ho
 
 # Compliance Functions
 
+To make compliance with these guidelines easier, the `lib.sh` file contains some useful functions which perform common tasks. The file is intended to be [sourced][source].
 
+The functions are as follows:
+
+- `create <ROLE>` when you're CWD is the `projects` directory, `create` will generate an empty project skeleton.
 
 <!-- bibliography -->
 
@@ -118,3 +122,4 @@ For more information on how `vars/extern` is to be used, see the document on [Ho
 [snake-case]: https://en.wikipedia.org/wiki/Snake_case
 [inventory-vars]: https://github.com/ansible/ansible/issues/8281#issuecomment-50089754
 [howto-deploy]: how-to-run-a-deployment
+[source]: http://www.tldp.org/HOWTO/Bash-Prompt-HOWTO/x237.html
