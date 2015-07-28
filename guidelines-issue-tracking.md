@@ -1,18 +1,18 @@
 # Issue Tracking Guidelines Index
 
-- [How to Use This Document](#how-to-use-this-document)
-- [Labels](#labels)
-  - [General-Purpose Labels](#general-purpose-labels)
-  - [Priorities](#priorities)
-  - [Project Labels](#project-labels)
-  - [Tasks, Jobs, and Enhancements](#tasks-jobs-and-enhancements)
-    - [Tasks](#tasks)
-    - [Jobs](#jobs)
-    - [Enhancements](#enhancements)
-  - [New Labels](#new-labels)
-- [Milestones](#milestones)
-  - [Regular Milestones &amp; Ticket Auditing](#regular-milestones--ticket-auditing)
-  - [Ongoing Milestones](#ongoing-milestones)
+- [How to Use This Document][howto-use]
+- [Labels][labels]
+  - [General-Purpose Labels][general-labels]
+  - [Priorities][priorities]
+  - [Project Labels][project-labels]
+  - [Tasks, Jobs, and Enhancements][time-labels]
+    - [Tasks][tasks]
+    - [Jobs][jobs]
+    - [Enhancements][enhancements]
+  - [New Labels][new-labels]
+- [Milestones][milestones]
+  - [Regular Milestones &amp; Ticket Auditing][ticket-audits]
+  - [Ongoing Milestones][ongoing-milestones]
 
 # How to Use This Document
 
@@ -162,3 +162,17 @@ For an ongoing milestone (one which lacks a due date), it must be approved. A ti
 - why it makes more sense as a milestone than a label
 
 This is done to prevent a proliferation of milestones without expiry. It's also important, before you suggest a milestone without expiry, to ensure that very few tickets would actually be eligible. We want as few tickets to fly under the radar as possible, and being associated with a milestone that never undergoes a ticket audit (as described above) is one way for tickets to be ignored.
+
+[howto-use]: #how-to-use-this-document
+[labels]: #labels
+[general-labels]: #general-purpose-labels
+[priorities]: #priorities
+[project-labels]: #project-labels
+[time-labels]: #tasks-jobs-and-enhancements
+[tasks]: #tasks
+[jobs]: #jobs
+[enhancements]: #enhancements
+[new-labels]: #new-labels
+[milestones]: #milestones
+[ticket-audits]: #regular-milestones--ticket-auditing
+[ongoing-milestones]: #ongoing-milestones
