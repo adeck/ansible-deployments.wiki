@@ -2,9 +2,9 @@
 
 | first | second | third |
 |-------|--------|-------|
-| hello |
- world |
- how's |
+| hello 
+| world 
+| how's |
  life | today | |
 
 - [How to Use This Document][howto-use]
