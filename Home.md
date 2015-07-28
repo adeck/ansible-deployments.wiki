@@ -14,6 +14,8 @@ If you're new, and want to help, there are some important [guidelines][] you'll 
 
 The two places you'll want to start are [projects][] and [roles][]. To make it easier to navigate the repo, it's also strongly recommended you read [the repo structure guidelines][structure].
 
+<!-- bibliography -->
+
 [github]: https://github.com
 [guidelines]: guidelines
 [roles]: roles
