@@ -1,5 +1,12 @@
 # Issue Tracking Guidelines Index
 
+| first | second | third |
+|-------|--------|-------|
+| hello |
+ world 
+| how's |
+| life | today | |
+
 - [How to Use This Document][howto-use]
 - [Labels][labels]
   - [General-Purpose Labels][general-labels]
