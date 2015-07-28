@@ -11,13 +11,18 @@ If you just want to use the code / understand where everything is and how it's o
 
 # Current List of Guidelines
 
-- [Repo Structure](guidelines-structure)
-- [Coding](guidelines-coding)
-- [Testing](guidelines-testing)
-- [Documentation](guidelines-documentation)
-- [Issue Tracking](guidelines-issue-tracking)
+- [Repo Structure][structure]
+- [Coding][coding]
+- [Testing][testing]
+- [Documentation][documentation]
+- [Issue Tracking][issue-tracking]
 
 [to-read]: #what-should-i-read
 [current]: #current-list-of-guidelines
 [roles]: roles
 [projects]: projects
+[structure]: guidelines-structure
+[coding]: guidelines-coding
+[testing]: guidelines-testing
+[documentation]: guidelines-documentation
+[issue-tracking]: guidelines-issue-tracking
