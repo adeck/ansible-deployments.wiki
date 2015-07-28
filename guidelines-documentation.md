@@ -33,11 +33,11 @@
 
 # Roles
 
-1. All roles must have an associated document under `roles-<ROLE_NAME>`, where `<ROLE_NAME>` is the name of the role 
+1. All roles must have an associated document under `roles-<ROLE_NAME>`, where `<ROLE_NAME>` is the name of the role as it appears in the `roles` directory.
 
 # Projects
 
-1. All projects must have an associated document under `projects-<PROJECT_NAME>`, where `<PROJECT_NAME>` is the name of the project.
+1. All projects must have an associated document under `projects-<PROJECT_NAME>`, where `<PROJECT_NAME>` is the name of the project as it appears in the `projects` directory.
 
 [all]: #all-documentation
 [roles]: #roles
