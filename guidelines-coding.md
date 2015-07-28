@@ -53,6 +53,8 @@ Without further ado...
 3. Any plaintext / config files managed by ansible should begin with an `{{ ansible_managed }}` comment if they are going to be copied to the remote.
 4. Use [`lower_snake_case`][snake-case] for variable names. Variables must be given names which reflect how they are used. This does **not** mean using role-specific prefixes, but it **does** mean that if a variable, which would otherwise have a general-seeming name, could only be used in a config file for a particular application, that application's name followed by an underscore should prefix the variable name. So if the application `foo` had a `timeout` variable, you'd want to name the variable `foo_timeout` rather than simply `timeout`.
 
+<!-- bibliography -->
+
 [guidelines]: guidelines
 [testing]: guidelines-testing
 [documentation]: guidelines-documentation
