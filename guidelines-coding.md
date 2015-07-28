@@ -12,7 +12,7 @@ Conforming to all the specifications here is a prerequisite for all code submiss
 
 Guidelines are important for any coding project; they make it easy for new people to join, and make it easier for everyone to maintain and improve the existing codebase. Some rules are added for readability, some are for navigational ease, some are intended to increase modularity, others are intended for security. None of these guidelines are arbitrary; they all have specific, practical reasons behind them, even if (for conciseness' sake) those reasons aren't given alongside the rule.
 
-This document covers coding guidelines, but there are also [equally important documents](guidelines) which cover the guidelines for documentation, testing, and project structure. If you're doing any coding at all, reading the testing guidelines is mandatory, and if you're planning on writing / editing documentation, or writing any more code than a bugfix, reading the documentation guidelines is also mandatory.
+This document covers coding guidelines, but there are also [equally important documents][guidelines] which cover the guidelines for documentation, testing, and project structure. If you're doing any coding at all, reading the testing guidelines is mandatory, and if you're planning on writing / editing documentation, or writing any more code than a bugfix, reading the documentation guidelines is also mandatory.
 
 Without further ado...
 
@@ -20,7 +20,7 @@ Without further ado...
 
 1. If it is impossible in a given circumstance to comply with a given requirement, document the exception and give a brief explanation of why it was necessary in both the commit comment, and (if you are writing a role) in a file called `exceptions.md` under the `doc` directory for that role.
 2. Any pull request comment should begin with the string "REQUEST". Why? To make it easy to detect people who haven't read the guidelines.
-3. Commits must not be made to `master` until they have been tested, and the precise nature of that testing has been documented in the "testing" section of the wiki article for each role. See [testing](guidelines-testing) and [documentation](guidelines-documentation). At a bare minimum, the role must be run as part of a playbook twice against a clean install of the operating system it targets. The first run is executed to establish that the role performs its tasks successfully on initial run, the second is to establish the [idempotence][] of the first run.
+3. Commits must not be made to `master` until they have been tested, and the precise nature of that testing has been documented in the "testing" section of the wiki article for each role. See [testing][] and [documentation][]. At a bare minimum, the role must be run as part of a playbook twice against a clean install of the operating system it targets. The first run is executed to establish that the role performs its tasks successfully on initial run, the second is to establish the [idempotence][] of the first run.
 4. The correct / canonical way to begin a new project is to source `lib.sh`, cd into `projects`, and run `create <NAME_OF_PROJECT>`. This guarantees a baseline of compliance to project structure guidelines.
 
 # Code Formatting
@@ -53,4 +53,7 @@ Without further ado...
 3. Any plaintext / config files managed by ansible should begin with an `{{ ansible_managed }}` comment if they are going to be copied to the remote.
 4. Use [`lower_snake_case`](https://en.wikipedia.org/wiki/Snake_case) for variable names. Variables must be given names which reflect how they are used. This does **not** mean using role-specific prefixes, but it **does** mean that if a variable, which would otherwise have a general-seeming name, could only be used in a config file for a particular application, that application's name followed by an underscore should prefix the variable name. So if the application `foo` had a `timeout` variable, you'd want to name the variable `foo_timeout` rather than simply `timeout`.
 
+[guidelines]: guidelines
+[testing]: guidelines-testing
+[documentation]: guidelines-documentation
 [idempotence]: https://en.wikipedia.org/wiki/Idempotence#Computer_science_meaning
