@@ -39,6 +39,8 @@
 
 1. All projects must have an associated document under `projects-<PROJECT_NAME>`, where `<PROJECT_NAME>` is the name of the project as it appears in the `projects` directory.
 
+<!-- bibliography -->
+
 [all]: #all-documentation
 [roles]: #roles
 [projects]: #projects
