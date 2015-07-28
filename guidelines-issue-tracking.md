@@ -3,9 +3,9 @@
 | first | second | third |
 |-------|--------|-------|
 | hello |
- world 
-| how's 
-| life | today | |
+ world |
+ how's |
+ life | today | |
 
 - [How to Use This Document][howto-use]
 - [Labels][labels]
