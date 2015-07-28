@@ -31,6 +31,14 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
 | issue-tracking | For all tickets related to issue tracking, the specific issue-tracking system in use, the way it's used, the [issue tracking wiki page][issue-tracking] that you're currently reading, or any of the topics covered herein. |
 | security | Anything that relates to the security of the code written here / the systems that code is run on. So, defense-in-depth measures, exploitable vulnerabilities, permissions and access control, privacy, anonymity, encryption, and the like. Worth noting that not every issue which relates to a security-related role should have this label; only those issues which actually relate to the security functionality of a security role should be given this label. So, a task to simply rename variables in the firewall role, for example, probably shouldn't have the `security` label. |
 | testing | Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; in other words, if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels. |
+
+
+## Statuses
+
+The following labels relate to the status of a given ticket; whether action is being taken on the ticket, whether action is planned for the ticket, and the nature of that action.
+
+| Label | Description |
+|-------|-------------|
 | in-progress | There should only be one ticket labeled in-progress for each person. As the label suggests, it means the ticket is being worked on by the person to whom it's assigned. More specifically, it means the person to whom it's been assigned will not be able to work on other tickets until they've done with this one; so, it shouldn't be temporarily removed just because someone's using the bathroom or sleeping. Should only be removed when a ticket is closed, or if the asignee has switched to another ticket (for whatever reason). |
 | on-deck | Indicates that this ticket is on the radar of the assignee, and that once the assignee has completed their current `in-progress` task, this is one of the tasks they've decided to take on. Essentially, the assignee has called "dibs". That having been said, if they don't close it, they have to deal with that shame. |
 | blocked | The ticket cannot be dealt with until one or more other tickets are dealt with; those other tickets should be linked in the ticket labeled as `blocked`. You can link other tickets by simply putting an [octothorpe][] followed by the ticket number (e.g. `#23` will automatically become a link to ticket number 23). |
