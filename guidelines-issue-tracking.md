@@ -122,6 +122,8 @@ For an ongoing milestone (one which lacks a due date), it must be approved. A ti
 
 This is done to prevent a proliferation of milestones without expiry. It's also important, before you suggest a milestone without expiry, to ensure that very few tickets would actually be eligible. We want as few tickets to fly under the radar as possible, and being associated with a milestone that never undergoes a ticket audit (as described above) is one way for tickets to be ignored.
 
+<!-- bibliography -->
+
 [howto-use]: #how-to-use-this-document
 [labels]: #labels
 [general-labels]: #general-purpose-labels
