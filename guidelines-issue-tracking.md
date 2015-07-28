@@ -26,9 +26,9 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
 
 | Label | Description |
 |-------|-------------|
-| clean-code | Any ticket which relates to <a href="https://en.wikipedia.org/wiki/Code_refactoring">refactoring</a> code, changing the <script>alert('hello, world');</script>existing <a href="guidelines-coding">coding guidelines</a>, or which otherwise relates to making the codebase more readable / maintainable. |
+| clean-code | Any ticket which relates to [refactoring][] code, changing the existing [coding guidelines][coding], or which otherwise relates to making the codebase more readable / maintainable. |
 | documentation | For all tickets relating to documentation or the wiki. |
-| issue-tracking | For all tickets related to issue tracking, the specific issue-tracking system in use, the way it's used, the <a href="guidelines-issue-tracking">issue tracking wiki page</a> that you're currently reading, or any of the topics covered herein. |
+| issue-tracking | For all tickets related to issue tracking, the specific issue-tracking system in use, the way it's used, the [issue tracking wiki page][issue-tracking] that you're currently reading, or any of the topics covered herein. |
 | security | Anything that relates to the security of the code written here / the systems that code is run on. So, defense-in-depth measures, exploitable vulnerabilities, permissions and access control, privacy, anonymity, encryption, and the like. Worth noting that not every issue which relates to a security-related role should have this label; only those issues which actually relate to the security functionality of a security role should be given this label. So, a task to simply rename variables in the firewall role, for example, probably shouldn't have the `security` label. |
 | testing | Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; in other words, if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels. |
 | in-progress | There should only be one ticket labeled in-progress for each person. As the label suggests, it means the ticket is being worked on by the person to whom it's assigned. More specifically, it means the person to whom it's been assigned will not be able to work on other tickets until they've done with this one; so, it shouldn't be temporarily removed just because someone's using the bathroom or sleeping. Should only be removed when a ticket is closed, or if the asignee has switched to another ticket (for whatever reason). |
@@ -146,4 +146,6 @@ This is done to prevent a proliferation of milestones without expiry. It's also 
 [ticket-audits]: #regular-milestones--ticket-auditing
 [ongoing-milestones]: #ongoing-milestones
 
-[existing]: test
+[refactoring]: https://en.wikipedia.org/wiki/Code_refactoring
+[coding]: guidelines-coding
+[issue-tracking]: guidelines-issue-tracking
