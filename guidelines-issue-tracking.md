@@ -46,6 +46,7 @@ The following labels relate to the status of a given ticket; whether action is b
 | wontfix | This should go on any closed ticket which has not been resolved, but for which there is no plan for resolution; issues being put off indefinitely. This is to be used primarily for feature requests, and for it to be applied to any other type of ticket requires a five day grace period during which the issue is labeled `may-not-fix` before being closed and given this label. |
 | may-not-fix | If an issue is not a feature request, it may not be closed or assigned the `wontfix` label until it has had the `may-not-fix` label for five days. The person assigning this label must comment as to the reason when they assign the label. During the five subsequent days, if no one disagrees with the designation or removes the tag, the issue should be labeled `wontfix` and closed. |
 | ..................... |
+<!-- The above is a horrible kludge to make up for the fact that word-wrap:break-word thinks it's totally fine to break words on dashes. Does that bug you? Because it bugs me. But hey- don't hate the player; hate the game. -->
 
 ## Priorities
 
