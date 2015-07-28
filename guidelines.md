@@ -17,6 +17,8 @@ If you just want to use the code / understand where everything is and how it's o
 - [Documentation][documentation]
 - [Issue Tracking][issue-tracking]
 
+<!-- bibliography -->
+
 [to-read]: #what-should-i-read
 [current]: #current-list-of-guidelines
 [roles]: roles
