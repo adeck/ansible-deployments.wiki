@@ -49,7 +49,7 @@ The priority associated with a given issue is indicated by one of the following 
 
 ## Project Labels
 
-For every new project, that project should be assigned an orange label (to match the other project labels) and added to the list of roles [here][roles]. The project label must bear the same name as the directory under `projects` associated with the given project. Items should only be given a label associated with a particular project if the ticket is specific to that project **and only that project**. So, for example, despite the fact that the `ferm` role should be included in all projects, a ticket which affects the `ferm` role shouldn't be labeled with all the project labels **unless** the issue only relates to how the `ferm` role is behaving with respect to that project.
+For every new project, that project should be assigned an orange label (to match the other project labels) and added to [the list of roles][roles]. The project label must bear the same name as the directory under `projects` associated with the given project. Items should only be given a label associated with a particular project if the ticket is specific to that project **and only that project**. So, for example, despite the fact that the `ferm` role should be included in all projects, a ticket which affects the `ferm` role shouldn't be labeled with all the project labels **unless** the issue only relates to how the `ferm` role is behaving with respect to that project.
 
 ## Tasks, Jobs, and Enhancements
 
