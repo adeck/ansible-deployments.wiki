@@ -104,6 +104,10 @@ For more information on how `vars/extern` is to be used, see the document on [Ho
 
 # Compliance Functions
 
+
+
+<!-- bibliography -->
+
 [notation]: #notation-used-in-this-document
 [goals]: #goals
 [overall]: #overall-structure
