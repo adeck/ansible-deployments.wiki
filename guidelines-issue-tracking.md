@@ -33,7 +33,6 @@ While how to use most of these should hopefully be obvious, for clarity's sake t
 | security | Anything that relates to the security of the code written here / the systems that code is run on. So, defense-in-depth measures, exploitable vulnerabilities, permissions and access control, privacy, anonymity, encryption, and the like. Worth noting that not every issue which relates to a security-related role should have this label; only those issues which actually relate to the security functionality of a security role should be given this label. So, a task to simply rename variables in the firewall role, for example, probably shouldn't have the `security` label. |
 | testing | Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; in other words, if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels. |
 
-
 ## Statuses
 
 The following labels relate to the status of a given ticket; whether action is being taken on the ticket, whether action is planned for the ticket, and the nature of that action.
