@@ -1,12 +1,5 @@
 # Issue Tracking Guidelines Index
 
-| first | second | third |
-|-------|--------|-------|
-| hello \
-| world 
-| how's |
- life | today | |
-
 - [How to Use This Document][howto-use]
 - [Labels][labels]
   - [General-Purpose Labels][general-labels]
@@ -31,48 +24,17 @@ This is a living document; anytime the list of labels or milestones is modified,
 
 While how to use most of these should hopefully be obvious, for clarity's sake their use is documented here.
 
-<table>
-  <tr>
-    <th>Label</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td>clean-code</td>
-    <td>Any ticket which relates to <a href="https://en.wikipedia.org/wiki/Code_refactoring">refactoring</a> code, changing the <script>alert('hello, world');</script>existing <a href="guidelines-coding">coding guidelines</a>, or which otherwise relates to making the codebase more readable / maintainable.</td>
-  </tr>
-  <tr>
-    <td>documentation</td>
-    <td>For all tickets relating to documentation or the wiki.</td>
-  </tr>
-  <tr>
-    <td>issue-tracking</td>
-    <td>For all tickets related to issue tracking, the specific issue-tracking system in use, the way it's used, the <a href="guidelines-issue-tracking">issue tracking wiki page</a> that you're currently reading, or any of the topics covered herein.</td>
-  </tr>
-  <tr>
-    <td>security</td>
-    <td>Anything that relates to the security of the code written here / the systems that code is run on. So, defense-in-depth measures, exploitable vulnerabilities, permissions and access control, privacy, anonymity, encryption, and the like. Worth noting that not every issue which relates to a security-related role should have this label; only those issues which actually relate to the security functionality of a security role should be given this label. So, a task to simply rename variables in the firewall role, for example, probably shouldn't have the `security` label.</td>
-  </tr>
-  <tr>
-    <td>testing</td>
-    <td>Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; in other words, if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels.</td>
-  </tr>
-  <tr>
-    <td>in-progress</td>
-    <td>There should only be one ticket labeled in-progress for each person. As the label suggests, it means the ticket is being worked on by the person to whom it's assigned. More specifically, it means the person to whom it's been assigned will not be able to work on other tickets until they've done with this one; so, it shouldn't be temporarily removed just because someone's using the bathroom or sleeping. Should only be removed when a ticket is closed, or if the asignee has switched to another ticket (for whatever reason).</td>
-  </tr>
-  <tr>
-    <td>on-deck</td>
-    <td>Indicates that this ticket is on the radar of the assignee, and that once the assignee has completed their current `in-progress` task, this is one of the tasks they've decided to take on. Essentially, the assignee has called "dibs". That having been said, if they don't close it, they have to deal with that shame.</td>
-  </tr>
-  <tr>
-    <td>wontfix</td>
-    <td>This should go on any closed ticket which has not been resolved, but for which there is no plan for resolution; issues being put off indefinitely. This is to be used primarily for feature requests, and for it to be applied to any other type of ticket requires a five day grace period during which the issue is labeled `may-not-fix` before being closed and given this label.</td>
-  </tr>
-  <tr>
-    <td>may-not-fix</td>
-    <td>If an issue is not a feature request, it may not be closed or assigned the `wontfix` label until it has had the `may-not-fix` label for five days. The person assigning this label must comment as to the reason when they assign the label. During the five subsequent days, if no one disagrees with the designation or removes the tag, the issue should be labeled `wontfix` and closed.</td>
-  </tr>
-</table>
+| Label | Description |
+|-------|-------------|
+| clean-code | Any ticket which relates to <a href="https://en.wikipedia.org/wiki/Code_refactoring">refactoring</a> code, changing the <script>alert('hello, world');</script>existing <a href="guidelines-coding">coding guidelines</a>, or which otherwise relates to making the codebase more readable / maintainable. |
+| documentation | For all tickets relating to documentation or the wiki. |
+| issue-tracking | For all tickets related to issue tracking, the specific issue-tracking system in use, the way it's used, the <a href="guidelines-issue-tracking">issue tracking wiki page</a> that you're currently reading, or any of the topics covered herein. |
+| security | Anything that relates to the security of the code written here / the systems that code is run on. So, defense-in-depth measures, exploitable vulnerabilities, permissions and access control, privacy, anonymity, encryption, and the like. Worth noting that not every issue which relates to a security-related role should have this label; only those issues which actually relate to the security functionality of a security role should be given this label. So, a task to simply rename variables in the firewall role, for example, probably shouldn't have the `security` label. |
+| testing | Anything that relates to testing the code should be given this label. Specifically, this should only be used to refer to tests of code; in other words, if documentation or the issue tracker are to be tested, or if changes are to be made to the aforementioned on a trial basis, that would not fall under this label. If those additional activities start happening often enough that a label would be useful, they will get their own labels. |
+| in-progress | There should only be one ticket labeled in-progress for each person. As the label suggests, it means the ticket is being worked on by the person to whom it's assigned. More specifically, it means the person to whom it's been assigned will not be able to work on other tickets until they've done with this one; so, it shouldn't be temporarily removed just because someone's using the bathroom or sleeping. Should only be removed when a ticket is closed, or if the asignee has switched to another ticket (for whatever reason). |
+| on-deck | Indicates that this ticket is on the radar of the assignee, and that once the assignee has completed their current `in-progress` task, this is one of the tasks they've decided to take on. Essentially, the assignee has called "dibs". That having been said, if they don't close it, they have to deal with that shame. |
+| wontfix | This should go on any closed ticket which has not been resolved, but for which there is no plan for resolution; issues being put off indefinitely. This is to be used primarily for feature requests, and for it to be applied to any other type of ticket requires a five day grace period during which the issue is labeled `may-not-fix` before being closed and given this label. |
+| may-not-fix | If an issue is not a feature request, it may not be closed or assigned the `wontfix` label until it has had the `may-not-fix` label for five days. The person assigning this label must comment as to the reason when they assign the label. During the five subsequent days, if no one disagrees with the designation or removes the tag, the issue should be labeled `wontfix` and closed. |
 
 ## Priorities
 
