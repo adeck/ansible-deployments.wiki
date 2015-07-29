@@ -38,11 +38,12 @@ Everything else in this document can be understood within that framework.
 ├── projects/
 |   └── ...
 └── shared/
+    ├── ansible.cfg
     └── roles/
         └── ...
 ```
 
-The `shared` directory is for any resources that would be shared across projects. At the moment, that only includes roles but, as the repo matures, support for sharing further resources may be added to this specification. Apart from `README.md`, you'll notice all of the filenames are lowercase and contain no spaces. This is intentional. As with variables, files / directories are named using [`lower_snake_case`][snake-case], and limited to lowercase alphanumerics (`[a-z0-9]`), underscores (`_`), and full stops (`.`).
+The `shared` directory is for any resources that would be shared across projects. At the moment, that only includes roles and ansible.cfg but, as the repo matures, support for sharing further resources may be added to this specification. Apart from `README.md`, you'll notice all of the filenames are lowercase and contain no spaces. This is intentional. As with variables, all files / directories are named using [`lower_snake_case`][snake-case], and limited to lowercase alphanumerics (`[a-z0-9]`), underscores (`_`), and full stops (`.`).
 
 The `projects` directory contains a single directory for each project, as defined below.
 
@@ -57,6 +58,7 @@ Specifically, the directory structure is as follows (directories should be omitt
 
 ```
 .
+├── ansible.cfg@
 ├── plays/
 |   ├── roles@ -> ../roles
 |   └── ...
