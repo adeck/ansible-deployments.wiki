@@ -90,7 +90,6 @@ For more information on how the inventory and `host_vars` should be handled, see
 |   └── ...
 ├── vars/
 |   └── defaults/
-|       ├── main.yml
 |       └── ...
 ├── files/
 |   └── ...
@@ -98,7 +97,7 @@ For more information on how the inventory and `host_vars` should be handled, see
     └── ...
 ```
 
-The omission of `defaults` and `meta` is intentional. `defaults` is omitted because it only loads `defaults/main.yml`, which means that it is impossible in the `defaults` directory to split variables into multiple files / organize by category. As such, the current solution is to `vars_files` include all the files under `vars/defaults` within `tasks/main.yml`, and then `vars_files` all the files in `vars/extern/` (which should not be defined in the repo, because it is only necessary if a user wants to override a default that should never need to be overridden. It is a convenience provided to the end-user which repo developers should never need to use).
+The omission of `defaults` and `meta` is intentional. `defaults` is omitted because it only loads `defaults/main.yml`, which means that it is impossible in the `defaults` directory to split variables into multiple files / organize by category. As such, the current solution is to `include_vars` (from within `tasks/main.yml`) all the files under `vars/defaults/`, and then do the same thing with all the files in `vars/extern/` (which should not be defined in the repo, because it is only necessary if a user wants to override a default that should never need to be overridden. It is a convenience provided to the end-user which repo developers should never need to use).
 
 For more information on how `vars/extern` is to be used, see the document on [How to Run a Deployment][howto-deploy].
 
