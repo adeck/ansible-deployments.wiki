@@ -58,8 +58,8 @@ Specifically, the directory structure is as follows (directories should be omitt
 
 ```
 .
-├── ansible.cfg@
 ├── plays/
+|   ├── ansible.cfg@
 |   ├── roles@ -> ../roles
 |   └── ...
 ├── inventory/
