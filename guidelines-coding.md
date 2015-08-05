@@ -49,6 +49,15 @@ Without further ado...
   
        - name: install gcc
          yum: name=gcc state=present
+
+  If you need to perform a `local_action`, it's worth noting that you can use the `args` syntax to specify arguments as follows:
+  
+       - local_action: file
+         args:
+           name: hello
+           state: directory
+           mode: 0500
+
 2. Packages should always be either `present` or `absent`; use of `latest` must be approved on a case-by-case basis, and should only be used in security hardening contexts. Where possible, package versioning should be left up to the person running the play, not the one writing the role. Naturally the line may become somewhat blurred in a role for `spacewalk`, `aptly`, `pkgng`, etc. and that will be taken into account for such roles.
 3. Any plaintext / config files managed by ansible should begin with an `{{ ansible_managed }}` comment if they are going to be copied to the remote.
 4. Use [`lower_snake_case`][snake-case] for variable names. Variables must be given names which reflect how they are used. This does **not** mean using role-specific prefixes, but it **does** mean that if a variable, which would otherwise have a general-seeming name, could only be used in a config file for a particular application, that application's name followed by an underscore should prefix the variable name. So if the application `foo` had a `timeout` variable, you'd want to name the variable `foo_timeout` rather than simply `timeout`.
