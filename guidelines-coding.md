@@ -23,7 +23,7 @@ Without further ado...
 3. Commits must not be made to `master` until they have been tested, and the precise nature of that testing has been documented in the "testing" section of the wiki article for each role. See [testing][] and [documentation][]. At a bare minimum, the role must be run as part of a playbook twice against a clean install of the operating system it targets. The first run is executed to establish that the role performs its tasks successfully on initial run, the second is to establish the [idempotence][] of the first run.
 4. The correct / canonical way to begin a new project is to source `lib.sh`, cd into `projects`, and run `create <NAME_OF_PROJECT>`. This guarantees a baseline of compliance to project structure guidelines.
 
-# Code Formatting
+# Code
 ## All Code
 
 1. All lines must be 80 characters or fewer where possible.
@@ -62,6 +62,9 @@ Without further ado...
 3. Any plaintext / config files managed by ansible should begin with an `{{ ansible_managed }}` comment if they are going to be copied to the remote.
 4. Use [`lower_snake_case`][snake-case] for variable names. Variables must be given names which reflect how they are used. This does **not** mean using role-specific prefixes, but it **does** mean that if a variable, which would otherwise have a general-seeming name, could only be used in a config file for a particular application, that application's name followed by an underscore should prefix the variable name. So if the application `foo` had a `timeout` variable, you'd want to name the variable `foo_timeout` rather than simply `timeout`.
 5. Always use an existing module where possible, giving preference to core modules over extensions, and giving preference to extensions over home-grown modules.
+6. There should be no ansible-generated warnings or errors from a production-ready playbook; syntactic, logical, or otherwise. So, all variables should be defined, `"{{ example_list }}"` syntax shouldn't be used with a `with_items`.
+7. Due, arguably, to a flaw in ansible, `include_vars` must not be used together with `with_items` because variables do not propagate correctly.
+8. Unfortunately, within roles, a given `tasks` file will look for things like the `files` directory relative to itself. In other words, if you have a file `tasks/install/dependencies.yml`, and it includes a `copy` task with `src: hello.txt`, it will be looking in `tasks/files/hello.txt` and not `files/hello.txt` within the role. This flaw is why we cannot have nice things. As such, while it is permissible to organize the `tasks` directory into a hierarchical format, it is **not** okay to add `file`-related tasks (so, that includes `script` and `copy`, for example) anywhere but in the top level. The goal is to allow files / entire hierarchies to be shuffled around under `tasks` without breaking everything by having hardcoded paths.
 
 <!-- bibliography -->
 
