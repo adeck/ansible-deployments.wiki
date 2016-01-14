@@ -70,7 +70,7 @@ Specifically, the directory structure is as follows (directories should be omitt
     └── ...@
 ```
 
-As may be expected, `ansible.cfg` and the `inventory` and `group_vars` directories behave as they normally do in an ansible deployment, and should be used similarly; inventory files should go directly under `inventory`, beside `group_vars` and `host_vars` (although inventory files other than template.ini, and `host_vars`, should never be pushed to the repository). Directories should be used for each group's entry in `group_vars`, so that the vars for each group are further separated by category, and are all suffixed with `.yml` (making it that much easier for text editors to automatically highlight).
+As may be expected, `ansible.cfg` and the `inventory` and `group_vars` directories behave as they normally do in an ansible deployment, and should be used similarly; inventory files should go directly under `inventory`, beside `group_vars` and `host_vars` (although inventory files other than template.ini, and `group_vars`, should never be pushed to the repository). Directories should be used for each group's entry in `group_vars`, so that the vars files for each group are further separated by category, and are all suffixed with `.yml` (making it that much easier for text editors to automatically highlight).
 
 **NOTE:** While placing the `group_vars` and `host_vars` directory beside inventory files in their own directory, rather than keeping them alongside the playbooks, is unusual, it is [written into ansible][inventory-vars]. Which means that, once you've specified the inventory file to use via `-i inventory/<FILE>`, you don't need to pass any other options to account for the `group_vars` or `host_vars` locations.
 
