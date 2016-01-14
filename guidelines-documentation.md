@@ -21,7 +21,7 @@
   - that confused person opens up an issue ticket to ask about the `bind` role's wiki page, and
   - in the comment discussion on the issue ticket, at least one in four of the commenters didn't know what a DNS server was when the ticket was created, then
   - the `bind` role wiki page must be edited, and the first reference to [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) on that page must be turned into a link which points to more information about DNS.
-8. Provide examples! Abstract ideas easier are often far easier to understand by providing concrete example code / example scenarios.
+8. Provide examples! When you provide concrete example code / example scenarios abstract ideas are often far easier to understand.
 9. Diagrams and images are permitted and encouraged. Not every article needs them, and their presence is certainly not a requirement, but keep them in mind. For showing dependencies, relationships between machines / roles, timelines, and control flow, they are especially useful.
 10. Rules which apply to numbers do not apply to numbers used in code examples; it should be possible to unambiguously infer numeric base and other characteristics of a number from its representation within the code (via the same means used by the lexer for that language).
 11. Nonnegative integers lower than 10 should be written out in words (e.g. one, nine, four, zero), all other base-10 numbers should be written using decimal points and Arabic numerals (e.g. -3, 0.2, 14, -19, -0.2).
@@ -37,7 +37,7 @@
 
 # Projects
 
-1. All projects must have an associated document under `projects-<PROJECT_NAME>`, where `<PROJECT_NAME>` is the name of the project as it appears in the `projects` directory.
+1. All projects must have an associated document under `projects <PROJECT_NAME>`, where `<PROJECT_NAME>` is the name of the project as it appears in the `projects` directory.
 
 <!-- bibliography -->
 
